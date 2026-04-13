@@ -77,3 +77,20 @@ We introduce **MERED (Manipuri Entity Relationship Extraction Dataset)**:
 ```bash
 git clone https://github.com/jimmy3018/manipuri-relationship-extraction-Graph-GCN-TM-.git
 cd manipuri-relationship-extraction-Graph-GCN-TM-
+
+Train R-GCN: python rgcn_train_positive.py
+Train TM: python tm_train_encode_positive.py
+Evaluation:
+1. pipeline_eval_tm_with_encode_positive_new.py
+2. baselines implemented
+	•	BiLSTM
+	•	CNN + BiLSTM
+	•	Dependency-based GCN
+	•	XLM-R (multilingual transformer)
+	•	R-GCN (neural-only baseline)
+
+@article{manipuri_rgcn_tm,
+  title={Neuro-Symbolic Relation Extraction for Morphologically Rich Languages},
+  author={Jimmy Laishram},
+  year={2026}
+}
