@@ -1,0 +1,1993 @@
+{
+  "sentence_id": "MERED_001",
+  "sentence_text": "মশামকু স্কুল অসিগী গবর্মেন্ট রিগুলর ওজা ওইবা অমদি স্কুল দিবলপমেন্ট কম্মিটিগীসু সেক্রেটরি ওইবা আরএল ফাওসিনা পাউচে অসিদা ফোঙদোরকপদা মহৈরোয় অমদা ক্লাস ৱানদগী টু ফাওবনা থা অমদা লুপা 40 ক্লাস থ্রীদগী ফাইব ফাওবগীনা লুপা 50 অদুগা ক্লাস সিক্সতগী আইট ফাওবনা লুপা 80 থা অমদা টু্যসন ফী ওইনা লৌই হায়রি",
+  
+  "tokens": [
+    "মশামকু", "স্কুল", "অসিগী", "গবর্মেন্ট", "রিগুলর", "ওজা", "ওইবা",
+    "অমদি", "স্কুল", "দিবলপমেন্ট", "কম্মিটিগীসু", "সেক্রেটরি", "ওইবা",
+    "আরএল", "ফাওসিনা", "পাউচে", "অসিদা", "ফোঙদোরকপদা", "মহৈরোয়",
+    "অমদা", "ক্লাস", "ৱানদগী", "টু", "ফাওবনা", "থা", "অমদা", "লুপা", "40",
+    "ক্লাস", "থ্রীদগী", "ফাইব", "ফাওবগীনা", "লুপা", "50", "অদুগা",
+    "ক্লাস", "সিক্সতগী", "আইট", "ফাওবনা", "লুপা", "80", "থা", "অমদা",
+    "টু্যসন", "ফী", "ওইনা", "লৌই", "হায়রি"
+  ],
+
+  "morphological_segmentation": [
+    ["মশামকু"],
+    ["স্কুল"],
+    ["অসি", "গী"],
+    ["গবর্মেন্ট"],
+    ["রিগুলর"],
+    ["ওজা"],
+    ["ওই", "বা"],
+    ["অমদি"],
+    ["স্কুল"],
+    ["দিবলপমেন্ট"],
+    ["কম্মিটি", "গী", "সু"],
+    ["সেক্রেটরি"],
+    ["ওই", "বা"],
+    ["আরএল"],
+    ["ফাও", "সিনা"],
+    ["পাউচে"],
+    ["অসি", "দা"],
+    ["ফোঙ", "দোর", "কপ", "দা"],
+    ["মহৈরোয়"],
+    ["অম", "দা"],
+    ["ক্লাস"],
+    ["ৱান", "দগী"],
+    ["টু"],
+    ["ফাও", "বনা"],
+    ["থা"],
+    ["অম", "দা"],
+    ["লুপা"],
+    ["40"],
+    ["ক্লাস"],
+    ["থ্রী", "দগী"],
+    ["ফাইব"],
+    ["ফাও", "বগীনা"],
+    ["লুপা"],
+    ["50"],
+    ["অদুগা"],
+    ["ক্লাস"],
+    ["সিক্স", "তগী"],
+    ["আইট"],
+    ["ফাও", "বনা"],
+    ["লুপা"],
+    ["80"],
+    ["থা"],
+    ["অম", "দা"],
+    ["টু্যসন"],
+    ["ফী"],
+    ["ওই", "না"],
+    ["লৌই"],
+    ["হায়রি"]
+  ],
+
+  "pos_tags": [
+    "NOUN", "NOUN", "PART", "NOUN", "ADJ", "NOUN", "VERB",
+    "CONJ", "NOUN", "NOUN", "NOUN", "NOUN", "VERB",
+    "PROPN", "VERB", "VERB", "PART", "VERB", "NOUN",
+    "PART", "NOUN", "NUM", "NUM", "VERB", "NOUN", "PART", "NOUN", "NUM",
+    "NOUN", "NUM", "NUM", "VERB", "NOUN", "NUM", "CONJ",
+    "NOUN", "NUM", "NUM", "VERB", "NOUN", "NUM", "NOUN", "PART",
+    "NOUN", "NOUN", "PART", "VERB", "VERB"
+  ],
+
+  "ner_tags": [
+    "O", "ORG", "O", "ORG", "O", "O", "O",
+    "O", "ORG", "ORG", "ORG", "TITLE", "O",
+    "PERSON", "O", "O", "O", "O", "O",
+    "O", "O", "O", "O", "O", "O", "O", "MONEY", "MONEY",
+    "O", "O", "O", "O", "MONEY", "MONEY", "O",
+    "O", "O", "O", "O", "MONEY", "MONEY", "O", "O",
+    "O", "O", "O", "O", "O"
+  ],
+
+  "entities": [
+    {
+      "text": "মশামকু স্কুল",
+      "type": "ORG",
+      "start": 0,
+      "end": 1
+    },
+    {
+      "text": "স্কুল দিবলপমেন্ট কম্মিটি",
+      "type": "ORG",
+      "start": 8,
+      "end": 10
+    },
+    {
+      "text": "সেক্রেটরি",
+      "type": "TITLE",
+      "start": 11,
+      "end": 11
+    },
+    {
+      "text": "আরএল ফাওসিনা",
+      "type": "PERSON",
+      "start": 13,
+      "end": 14
+    }
+  ],
+
+  "entity_pairs": [
+    {
+      "head": "আরএল ফাওসিনা",
+      "tail": "স্কুল দিবলপমেন্ট কম্মিটি"
+    }
+  ],
+
+  "relation_type": [
+    "WORK_FOR"
+  ],
+
+  "relations": [
+    {
+      "head": "আরএল ফাওসিনা",
+      "tail": "স্কুল দিবলপমেন্ট কম্মিটি",
+      "relation": "SECRETARY_OF"
+    }
+  ],
+
+  "morpheme_roles": [
+    {"morpheme": "গী", "role": "GENITIVE"},
+    {"morpheme": "দা", "role": "LOCATIVE"},
+    {"morpheme": "দগী", "role": "SOURCE"},
+    {"morpheme": "তগী", "role": "SOURCE"},
+    {"morpheme": "না", "role": "INSTRUMENTAL"}
+  ],
+
+  "metadata": {
+    "language": "Manipuri (Meitei)",
+    "annotation_status": "auto + heuristic",
+    "notes": "Tuition fee structure mentioned per class group"
+  }
+}
+{
+  "sentence_id": "MERED_002",
+  "sentence_text": "মসিদসু নত্তনা চর্চনা চহী অমদা লুপা লীশিং 25 অমদি খামসোম ষ্টুদেন্টস এণ্ড য়ুথ ওর্গনাইজেসন্না লুপা লীশিং মঙা চহী অমদা স্কুল অসিগী অৱাত্ অপা গবর্নমেন্টনা য়েংশিনবীদবদগী পী হায়রি",
+
+  "tokens": [
+    "মসিদসু", "নত্তনা", "চর্চনা", "চহী", "অমদা", "লুপা", "লীশিং", "25",
+    "অমদি", "খামসোম", "ষ্টুদেন্টস", "এণ্ড", "য়ুথ", "ওর্গনাইজেসন্না",
+    "লুপা", "লীশিং", "মঙা", "চহী", "অমদা", "স্কুল", "অসিগী", "অৱাত্",
+    "অপা", "গবর্নমেন্টনা", "য়েংশিনবীদবদগী", "পী", "হায়রি"
+  ],
+
+  "morphological_segmentation": [
+    ["মসি", "দ", "সু"],
+    ["নত্ত", "না"],
+    ["চর্চ", "না"],
+    ["চহী"],
+    ["অম", "দা"],
+    ["লুপা"],
+    ["লীশিং"],
+    ["25"],
+    ["অমদি"],
+    ["খামসোম"],
+    ["ষ্টুদেন্টস"],
+    ["এণ্ড"],
+    ["য়ুথ"],
+    ["ওর্গনাইজেসন", "না"],
+    ["লুপা"],
+    ["লীশিং"],
+    ["মঙা"],
+    ["চহী"],
+    ["অম", "দা"],
+    ["স্কুল"],
+    ["অসি", "গী"],
+    ["অৱাত্"],
+    ["অপা"],
+    ["গবর্নমেন্ট", "না"],
+    ["য়েংশিনবীদব", "দগী"],
+    ["পী"],
+    ["হায়রি"]
+  ],
+
+  "pos_tags": [
+    "PART", "VERB", "NOUN", "NOUN", "PART", "NOUN", "NOUN", "NUM",
+    "CONJ", "ADJ", "NOUN", "CONJ", "NOUN", "NOUN",
+    "NOUN", "NOUN", "NUM", "NOUN", "PART", "NOUN", "PART", "NOUN",
+    "NOUN", "NOUN", "VERB", "VERB", "VERB"
+  ],
+
+  "ner_tags": [
+    "O", "O", "O", "O", "O", "MONEY", "MONEY", "MONEY",
+    "O", "O", "ORG", "O", "ORG", "ORG",
+    "MONEY", "MONEY", "MONEY", "O", "O", "ORG", "O", "O",
+    "O", "ORG", "O", "O", "O"
+  ],
+
+  "entities": [
+    {
+      "text": "ষ্টুদেন্টস এণ্ড য়ুথ ওর্গনাইজেসন",
+      "type": "ORG",
+      "start": 10,
+      "end": 13
+    },
+    {
+      "text": "স্কুল",
+      "type": "ORG",
+      "start": 19,
+      "end": 19
+    },
+    {
+      "text": "গবর্নমেন্ট",
+      "type": "ORG",
+      "start": 23,
+      "end": 23
+    },
+    {
+      "text": "লুপা লীশিং 25",
+      "type": "MONEY",
+      "start": 5,
+      "end": 7
+    },
+    {
+      "text": "লুপা লীশিং মঙা",
+      "type": "MONEY",
+      "start": 14,
+      "end": 16
+    }
+  ],
+
+  "entity_pairs": [
+    {
+      "head": "ষ্টুদেন্টস এণ্ড য়ুথ ওর্গনাইজেসন",
+      "tail": "স্কুল"
+    },
+    {
+      "head": "গবর্নমেন্ট",
+      "tail": "স্কুল"
+    }
+  ],
+
+  "relation_type": [
+    "SUPPORT",
+    "GOVERN"
+  ],
+
+  "relations": [
+    {
+      "head": "ষ্টুদেন্টস এণ্ড য়ুথ ওর্গনাইজেসন",
+      "tail": "স্কুল",
+      "relation": "FINANCIAL_SUPPORT"
+    },
+    {
+      "head": "গবর্নমেন্ট",
+      "tail": "স্কুল",
+      "relation": "ADMINISTERS"
+    }
+  ],
+
+  "morpheme_roles": [
+    {"morpheme": "না", "role": "AGENT"},
+    {"morpheme": "দা", "role": "LOCATIVE"},
+    {"morpheme": "গী", "role": "GENITIVE"},
+    {"morpheme": "দগী", "role": "SOURCE"},
+    {"morpheme": "সু", "role": "ADDITIVE"}
+  ],
+
+  "metadata": {
+    "language": "Manipuri (Meitei)",
+    "annotation_status": "auto + heuristic",
+    "notes": "Mentions financial contribution by student/youth organization and government oversight"
+  }
+},
+{
+  "sentence_id": "MERED_002",
+  "sentence_text": "মসিদসু নত্তনা চর্চনা চহী অমদা লুপা লীশিং 25 অমদি খামসোম ষ্টুদেন্টস এণ্ড য়ুথ ওর্গনাইজেসন্না লুপা লীশিং মঙা চহী অমদা স্কুল অসিগী অৱাত্ অপা গবর্নমেন্টনা য়েংশিনবীদবদগী পী হায়রি",
+
+  "tokens": [
+    "মসিদসু", "নত্তনা", "চর্চনা", "চহী", "অমদা", "লুপা", "লীশিং", "25",
+    "অমদি", "খামসোম", "ষ্টুদেন্টস", "এণ্ড", "য়ুথ", "ওর্গনাইজেসন্না",
+    "লুপা", "লীশিং", "মঙা", "চহী", "অমদা", "স্কুল", "অসিগী", "অৱাত্",
+    "অপা", "গবর্নমেন্টনা", "য়েংশিনবীদবদগী", "পী", "হায়রি"
+  ],
+
+  "morphological_segmentation": [
+    ["মসি", "দ", "সু"],
+    ["নত্ত", "না"],
+    ["চর্চ", "না"],
+    ["চহী"],
+    ["অম", "দা"],
+    ["লুপা"],
+    ["লীশিং"],
+    ["25"],
+    ["অমদি"],
+    ["খামসোম"],
+    ["ষ্টুদেন্টস"],
+    ["এণ্ড"],
+    ["য়ুথ"],
+    ["ওর্গনাইজেসন", "না"],
+    ["লুপা"],
+    ["লীশিং"],
+    ["মঙা"],
+    ["চহী"],
+    ["অম", "দা"],
+    ["স্কুল"],
+    ["অসি", "গী"],
+    ["অৱাত্"],
+    ["অপা"],
+    ["গবর্নমেন্ট", "না"],
+    ["য়েংশিনবীদব", "দগী"],
+    ["পী"],
+    ["হায়রি"]
+  ],
+
+  "pos_tags": [
+    "PART", "VERB", "NOUN", "NOUN", "PART", "NOUN", "NOUN", "NUM",
+    "CONJ", "ADJ", "NOUN", "CONJ", "NOUN", "NOUN",
+    "NOUN", "NOUN", "NUM", "NOUN", "PART", "NOUN", "PART", "NOUN",
+    "NOUN", "NOUN", "VERB", "VERB", "VERB"
+  ],
+
+  "ner_tags": [
+    "O", "O", "O", "O", "O", "MONEY", "MONEY", "MONEY",
+    "O", "O", "ORG", "O", "ORG", "ORG",
+    "MONEY", "MONEY", "MONEY", "O", "O", "ORG", "O", "O",
+    "O", "ORG", "O", "O", "O"
+  ],
+
+  "entities": [
+    {
+      "text": "ষ্টুদেন্টস এণ্ড য়ুথ ওর্গনাইজেসন",
+      "type": "ORG",
+      "start": 10,
+      "end": 13
+    },
+    {
+      "text": "স্কুল",
+      "type": "ORG",
+      "start": 19,
+      "end": 19
+    },
+    {
+      "text": "গবর্নমেন্ট",
+      "type": "ORG",
+      "start": 23,
+      "end": 23
+    },
+    {
+      "text": "লুপা লীশিং 25",
+      "type": "MONEY",
+      "start": 5,
+      "end": 7
+    },
+    {
+      "text": "লুপা লীশিং মঙা",
+      "type": "MONEY",
+      "start": 14,
+      "end": 16
+    }
+  ],
+
+  "entity_pairs": [
+    {
+      "head": "ষ্টুদেন্টস এণ্ড য়ুথ ওর্গনাইজেসন",
+      "tail": "স্কুল"
+    },
+    {
+      "head": "গবর্নমেন্ট",
+      "tail": "স্কুল"
+    }
+  ],
+
+  "relation_type": [
+    "SUPPORT",
+    "GOVERN"
+  ],
+
+  "relations": [
+    {
+      "head": "ষ্টুদেন্টস এণ্ড য়ুথ ওর্গনাইজেসন",
+      "tail": "স্কুল",
+      "relation": "FINANCIAL_SUPPORT"
+    },
+    {
+      "head": "গবর্নমেন্ট",
+      "tail": "স্কুল",
+      "relation": "ADMINISTERS"
+    }
+  ],
+
+  "morpheme_roles": [
+    {"morpheme": "না", "role": "AGENT"},
+    {"morpheme": "দা", "role": "LOCATIVE"},
+    {"morpheme": "গী", "role": "GENITIVE"},
+    {"morpheme": "দগী", "role": "SOURCE"},
+    {"morpheme": "সু", "role": "ADDITIVE"}
+  ],
+
+  "metadata": {
+    "language": "Manipuri (Meitei)",
+    "annotation_status": "auto + heuristic",
+    "notes": "Mentions financial contribution by student/youth organization and government oversight"
+  }
+},
+{
+  "sentence_id": "MERED_003",
+  "sentence_text": "স্কুল অসিগী প্রাইবেট ওজা মরি অমদি প্রাইবেট চৌকিদার অমগদা থা খুদিংগী তলব খক্তদা লুপা 11 500 খরচ তৌই হায়নসু পাওসিনা মখাতানা ফোঙদোকখি",
+
+  "tokens": [
+    "স্কুল", "অসিগী", "প্রাইবেট", "ওজা", "মরি", "অমদি",
+    "প্রাইবেট", "চৌকিদার", "অমগদা", "থা", "খুদিংগী",
+    "তলব", "খক্তদা", "লুপা", "11", "500", "খরচ",
+    "তৌই", "হায়নসু", "পাওসিনা", "মখাতানা", "ফোঙদোকখি"
+  ],
+
+  "morphological_segmentation": [
+    ["স্কুল"],
+    ["অসি", "গী"],
+    ["প্রাইবেট"],
+    ["ওজা"],
+    ["মরি"],
+    ["অমদি"],
+    ["প্রাইবেট"],
+    ["চৌকিদার"],
+    ["অম", "গদা"],
+    ["থা"],
+    ["খুদিং", "গী"],
+    ["তলব"],
+    ["খক্ত", "দা"],
+    ["লুপা"],
+    ["11"],
+    ["500"],
+    ["খরচ"],
+    ["তৌই"],
+    ["হায়", "নসু"],
+    ["পাও", "সিনা"],
+    ["মখা", "তানা"],
+    ["ফোঙদোক", "খি"]
+  ],
+
+  "pos_tags": [
+    "NOUN", "PART", "ADJ", "NOUN", "NUM", "CONJ",
+    "ADJ", "NOUN", "PART", "NOUN", "NOUN",
+    "NOUN", "PART", "NOUN", "NUM", "NUM", "NOUN",
+    "VERB", "PART", "VERB", "ADV", "VERB"
+  ],
+
+  "ner_tags": [
+    "ORG", "O", "O", "TITLE", "O", "O",
+    "O", "TITLE", "O", "O", "O",
+    "O", "O", "MONEY", "MONEY", "MONEY", "O",
+    "O", "O", "O", "O", "O"
+  ],
+
+  "entities": [
+    {
+      "text": "স্কুল",
+      "type": "ORG",
+      "start": 0,
+      "end": 0
+    },
+    {
+      "text": "প্রাইবেট ওজা",
+      "type": "TITLE",
+      "start": 2,
+      "end": 3
+    },
+    {
+      "text": "প্রাইবেট চৌকিদার",
+      "type": "TITLE",
+      "start": 6,
+      "end": 7
+    },
+    {
+      "text": "লুপা 11 500",
+      "type": "MONEY",
+      "start": 13,
+      "end": 15
+    }
+  ],
+
+  "entity_pairs": [
+    {
+      "head": "স্কুল",
+      "tail": "প্রাইবেট ওজা"
+    },
+    {
+      "head": "স্কুল",
+      "tail": "প্রাইবেট চৌকিদার"
+    },
+    {
+      "head": "স্কুল",
+      "tail": "লুপা 11 500"
+    }
+  ],
+
+  "relation_type": [
+    "EMPLOY",
+    "EMPLOY",
+    "HAS_COST"
+  ],
+
+  "relations": [
+    {
+      "head": "স্কুল",
+      "tail": "প্রাইবেট ওজা",
+      "relation": "EMPLOYS"
+    },
+    {
+      "head": "স্কুল",
+      "tail": "প্রাইবেট চৌকিদার",
+      "relation": "EMPLOYS"
+    },
+    {
+      "head": "স্কুল",
+      "tail": "লুপা 11 500",
+      "relation": "EXPENDITURE"
+    }
+  ],
+
+  "morpheme_roles": [
+    {"morpheme": "গী", "role": "GENITIVE"},
+    {"morpheme": "দা", "role": "LOCATIVE"},
+    {"morpheme": "না", "role": "AGENT"},
+    {"morpheme": "খি", "role": "PAST"},
+    {"morpheme": "সু", "role": "ADDITIVE"}
+  ],
+
+  "metadata": {
+    "language": "Manipuri (Meitei)",
+    "annotation_status": "auto + heuristic",
+    "notes": "Describes salary/payment structure for private teachers and watchmen"
+  }
+},
+{
+  "sentence_id": "MERED_004",
+  "sentence_text": "স্কুল অসিগী গবর্নমেন্ট হেড মাষ্টর উরিপোক্তগী ওজা অমনা ওইজরবসু মসিগী মথক্তা কম্মিটিনা কেরেলা মচা অমসু ৱায়দুনা হেড মাষ্টর ওইহল্লি হায়রি",
+
+  "tokens": [
+    "স্কুল", "অসিগী", "গবর্নমেন্ট", "হেড", "মাষ্টর", "উরিপোক্তগী",
+    "ওজা", "অমনা", "ওইজরবসু", "মসিগী", "মথক্তা", "কম্মিটিনা",
+    "কেরেলা", "মচা", "অমসু", "ৱায়দুনা", "হেড", "মাষ্টর",
+    "ওইহল্লি", "হায়রি"
+  ],
+
+  "morphological_segmentation": [
+    ["স্কুল"],
+    ["অসি", "গী"],
+    ["গবর্নমেন্ট"],
+    ["হেড"],
+    ["মাষ্টর"],
+    ["উরিপোক্", "তগী"],
+    ["ওজা"],
+    ["অম", "না"],
+    ["ওইজরব", "সু"],
+    ["মসি", "গী"],
+    ["মথক্তা"],
+    ["কম্মিটি", "না"],
+    ["কেরেলা"],
+    ["মচা"],
+    ["অম", "সু"],
+    ["ৱায়দু", "না"],
+    ["হেড"],
+    ["মাষ্টর"],
+    ["ওইহল্লি"],
+    ["হায়রি"]
+  ],
+
+  "pos_tags": [
+    "NOUN", "PART", "NOUN", "NOUN", "NOUN", "PROPN",
+    "NOUN", "PART", "VERB", "PART", "NOUN", "NOUN",
+    "PROPN", "NOUN", "PART", "VERB", "NOUN", "NOUN",
+    "VERB", "VERB"
+  ],
+
+  "ner_tags": [
+    "ORG", "O", "ORG", "TITLE", "TITLE", "LOC",
+    "TITLE", "O", "O", "O", "O", "ORG",
+    "PER", "O", "O", "O", "TITLE", "TITLE",
+    "O", "O"
+  ],
+
+  "entities": [
+    {
+      "text": "স্কুল",
+      "type": "ORG",
+      "start": 0,
+      "end": 0
+    },
+    {
+      "text": "গবর্নমেন্ট হেড মাষ্টর",
+      "type": "TITLE",
+      "start": 2,
+      "end": 4
+    },
+    {
+      "text": "উরিপোক্তগী",
+      "type": "LOC",
+      "start": 5,
+      "end": 5
+    },
+    {
+      "text": "কম্মিটি",
+      "type": "ORG",
+      "start": 11,
+      "end": 11
+    },
+    {
+      "text": "কেরেলা",
+      "type": "PER",
+      "start": 12,
+      "end": 12
+    },
+    {
+      "text": "হেড মাষ্টর",
+      "type": "TITLE",
+      "start": 16,
+      "end": 17
+    }
+  ],
+
+  "entity_pairs": [
+    {
+      "head": "কেরেলা",
+      "tail": "হেড মাষ্টর"
+    },
+    {
+      "head": "কম্মিটি",
+      "tail": "কেরেলা"
+    },
+    {
+      "head": "উরিপোক্তগী",
+      "tail": "ওজা"
+    }
+  ],
+
+  "relation_type": [
+    "APPOINTED_AS",
+    "SELECTED",
+    "LOCATED_IN"
+  ],
+
+  "relations": [
+    {
+      "head": "কেরেলা",
+      "tail": "হেড মাষ্টর",
+      "relation": "APPOINTED_AS"
+    },
+    {
+      "head": "কম্মিটি",
+      "tail": "কেরেলা",
+      "relation": "SELECTED"
+    },
+    {
+      "head": "ওজা",
+      "tail": "উরিপোক্তগী",
+      "relation": "FROM_LOCATION"
+    }
+  ],
+
+  "morpheme_roles": [
+    {"morpheme": "গী", "role": "GENITIVE"},
+    {"morpheme": "তগী", "role": "SOURCE"},
+    {"morpheme": "না", "role": "AGENT"},
+    {"morpheme": "সু", "role": "ADDITIVE"}
+  ],
+
+  "metadata": {
+    "language": "Manipuri (Meitei)",
+    "annotation_status": "auto + heuristic",
+    "notes": "Sentence indicates that a teacher from Uripok was selected/appointed as head master by the committee"
+  }
+},
+{
+  "sentence_id": "MERED_005",
+  "sentence_text": "গবর্নমেন্টকি ওজাশিং অসি চাং নাইনা লাকই হায়না সেক্রেটরিনা ফোঙদোকচরবসু পাউচে অসিগা উনবদি ফংলকখিদে",
+
+  "tokens": [
+    "গবর্নমেন্টকি", "ওজাশিং", "অসি", "চাং", "নাইনা", "লাকই",
+    "হায়না", "সেক্রেটরিনা", "ফোঙদোকচরবসু", "পাউচে",
+    "অসিগা", "উনবদি", "ফংলকখিদে"
+  ],
+
+  "morphological_segmentation": [
+    ["গবর্নমেন্ট", "কি"],
+    ["ওজা", "শিং"],
+    ["অসি"],
+    ["চাং"],
+    ["নাই", "না"],
+    ["লাকই"],
+    ["হায়", "না"],
+    ["সেক্রেটরি", "না"],
+    ["ফোঙদোকচরব", "সু"],
+    ["পাউচে"],
+    ["অসি", "গা"],
+    ["উনবদি"],
+    ["ফংলক", "খিদে"]
+  ],
+
+  "pos_tags": [
+    "NOUN", "NOUN", "DET", "NOUN", "VERB", "VERB",
+    "PART", "NOUN", "VERB", "VERB",
+    "PART", "ADV", "VERB"
+  ],
+
+  "ner_tags": [
+    "ORG", "O", "O", "O", "O", "O",
+    "O", "TITLE", "O", "O",
+    "O", "O", "O"
+  ],
+
+  "entities": [
+    {
+      "text": "গবর্নমেন্ট",
+      "type": "ORG",
+      "start": 0,
+      "end": 0
+    },
+    {
+      "text": "সেক্রেটরি",
+      "type": "TITLE",
+      "start": 7,
+      "end": 7
+    }
+  ],
+
+  "entity_pairs": [
+    {
+      "head": "সেক্রেটরি",
+      "tail": "গবর্নমেন্ট"
+    }
+  ],
+
+  "relation_type": [
+    "AFFILIATED_WITH"
+  ],
+
+  "relations": [
+    {
+      "head": "সেক্রেটরি",
+      "tail": "গবর্নমেন্ট",
+      "relation": "AFFILIATED_WITH"
+    }
+  ],
+
+  "morpheme_roles": [
+    {"morpheme": "কি", "role": "GENITIVE"},
+    {"morpheme": "না", "role": "AGENT"},
+    {"morpheme": "সু", "role": "ADDITIVE"},
+    {"morpheme": "গা", "role": "CONJUNCTIVE"}
+  ],
+
+  "metadata": {
+    "language": "Manipuri (Meitei)",
+    "annotation_status": "auto + conservative",
+    "notes": "Statement attributed to a secretary regarding government teachers; weak relational signal"
+  }
+},
+{
+  "sentence_id": "MERED_006",
+  "sentence_text": "খুঞ্জা লীশিং অমমুক্না খুন্দাবা খুন অসিগী মরুওইবা অৱাত্পা অমনা খুন অসিগী অনা লায়েংশঙ দিস্পেন্সরি লৈতবা অসিনি",
+  "tokens": [
+    "খুঞ্জা", "লীশিং", "অমমুক্না", "খুন্দাবা", "খুন", "অসিগী",
+    "মরুওইবা", "অৱাত্পা", "অমনা", "খুন", "অসিগী", "অনা",
+    "লায়েংশঙ", "দিস্পেন্সরি", "লৈতবা", "অসিনি"
+  ],
+  "morphological_segmentation": [
+    ["খুঞ্জা"], ["লীশিং"], ["অমমুক", "না"], ["খুন", "দা", "বা"],
+    ["খুন"], ["অসি", "গী"], ["মরুওই", "বা"], ["অৱাত্", "পা"],
+    ["অম", "না"], ["খুন"], ["অসি", "গী"], ["অ", "না"],
+    ["লায়েংশঙ"], ["দিস্পেন্সরি"], ["লৈত", "বা"], ["অসি", "নি"]
+  ],
+  "pos_tags": [
+    "NOUN", "NUM", "PART", "VERB", "NOUN", "PART",
+    "ADJ", "NOUN", "PART", "NOUN", "PART", "NOUN",
+    "NOUN", "NOUN", "VERB", "PART"
+  ],
+  "ner_tags": [
+    "O", "O", "O", "O", "LOC", "O",
+    "O", "O", "O", "LOC", "O", "O",
+    "FAC", "FAC", "O", "O"
+  ],
+  "entities": [
+    { "text": "খুন", "type": "LOC", "start": 4, "end": 4 },
+    { "text": "লায়েংশঙ দিস্পেন্সরি", "type": "FAC", "start": 12, "end": 13 }
+  ],
+  "entity_pairs": [
+    { "head": "লায়েংশঙ দিস্পেন্সরি", "tail": "খুন" }
+  ],
+  "relation_type": [
+    "LOCATED_IN"
+  ],
+  "relations": [
+    { "head": "লায়েংশঙ দিস্পেন্সরি", "tail": "খুন", "relation": "LOCATED_IN" }
+  ],
+  "morpheme_roles": [
+    { "morpheme": "না", "role": "AGENT" },
+    { "morpheme": "দা", "role": "LOCATIVE" },
+    { "morpheme": "গী", "role": "GENITIVE" },
+    { "morpheme": "নি", "role": "COPULA" }
+  ],
+  "metadata": {
+    "annotation_status": "auto + heuristic",
+    "notes": "Sentence states that the village lacks a health dispensary."
+  }
+},
+{
+  "sentence_id": "MERED_007",
+  "sentence_text": "অৱাত্পা অসিদগী মশানা ঞ্জান তাজদুনা খুন অসিগী অকোয়বা লূ-নান্না খুঞ্জাশিংনা থমলি অমদি শা ষণ ওকনচিংবা অমত্তা থাদোক্তুনা থম্নদে",
+  "tokens": [
+    "অৱাত্পা", "অসিদগী", "মশানা", "ঞ্জান", "তাজদুনা", "খুন", "অসিগী",
+    "অকোয়বা", "লূ-নান্না", "খুঞ্জাশিংনা", "থমলি", "অমদি",
+    "শা", "ষণ", "ওকনচিংবা", "অমত্তা", "থাদোক্তুনা", "থম্নদে"
+  ],
+  "morphological_segmentation": [
+    ["অৱাত্", "পা"], ["অসি", "দগী"], ["মশা", "না"], ["ঞ্জান"],
+    ["তাজদু", "না"], ["খুন"], ["অসি", "গী"], ["অকোয়", "বা"],
+    ["লূ-নান্", "না"], ["খুঞ্জাশিং", "না"], ["থমলি"], ["অমদি"],
+    ["শা"], ["ষণ"], ["ওকনচিং", "বা"], ["অমত্তা"], ["থাদোক্তু", "না"], ["থম্ন", "দে"]
+  ],
+  "pos_tags": [
+    "NOUN", "PART", "NOUN", "NOUN", "VERB", "LOC", "PART",
+    "ADJ", "NOUN", "NOUN", "VERB", "CONJ",
+    "NOUN", "NOUN", "VERB", "ADV", "VERB", "VERB"
+  ],
+  "ner_tags": [
+    "O", "O", "O", "O", "O", "LOC", "O",
+    "O", "O", "O", "O", "O",
+    "O", "O", "O", "O", "O", "O"
+  ],
+  "entities": [
+    { "text": "খুন", "type": "LOC", "start": 5, "end": 5 }
+  ],
+  "entity_pairs": [],
+  "relation_type": [],
+  "relations": [],
+  "morpheme_roles": [
+    { "morpheme": "দগী", "role": "SOURCE" },
+    { "morpheme": "না", "role": "AGENT" },
+    { "morpheme": "গী", "role": "GENITIVE" },
+    { "morpheme": "দে", "role": "TAM" }
+  ],
+  "metadata": {
+    "annotation_status": "auto + conservative",
+    "notes": "Sentence describes village-level problems; no strong explicit entity relation annotated."
+  }
+},
+{
+  "sentence_id": "MERED_008",
+  "sentence_text": "অনা লায়েংশঙ লৈতবা অসিদা নুংনাংবা ফোদোক্লদুনা মপি কাউন্সিলগী ভাইস প্রসিদেন্ট জয়কুমার শর্ম্মনা নুপীওইবীশিংনা অঙাং উনবা মতমদা কিলোমিটর 60 লাপ্না সেনাপতি তান্না চত্পদা খুদোং চারোইদবশিং অসিগী খনবীদুনা খুন অসিদা অঙাং উন্নবগী খুদোংচাবা য়াওবা দিস্পেন্সরি অমা শাবিনবা গবর্নমেন্টতা পাউচে অসিগী খুত্থাংদা তকশিল্লকখি",
+  "tokens": [
+    "অনা", "লায়েংশঙ", "লৈতবা", "অসিদা", "নুংনাংবা", "ফোদোক্লদুনা",
+    "মপি", "কাউন্সিলগী", "ভাইস", "প্রসিদেন্ট", "জয়কুমার", "শর্ম্মনা",
+    "নুপীওইবীশিংনা", "অঙাং", "উনবা", "মতমদা", "কিলোমিটর", "60",
+    "লাপ্না", "সেনাপতি", "তান্না", "চত্পদা", "খুদোং", "চারোইদবশিং",
+    "অসিগী", "খনবীদুনা", "খুন", "অসিদা", "অঙাং", "উন্নবগী",
+    "খুদোংচাবা", "য়াওবা", "দিস্পেন্সরি", "অমা", "শাবিনবা",
+    "গবর্নমেন্টতা", "পাউচে", "অসিগী", "খুত্থাংদা", "তকশিল্লকখি"
+  ],
+  "morphological_segmentation": [
+    ["অ", "না"], ["লায়েংশঙ"], ["লৈত", "বা"], ["অসি", "দা"], ["নুংনাং", "বা"],
+    ["ফোদোক্লদু", "না"], ["মপি"], ["কাউন্সিল", "গী"], ["ভাইস"], ["প্রসিদেন্ট"],
+    ["জয়কুমার"], ["শর্ম্ম", "না"], ["নুপীওইবীশিং", "না"], ["অঙাং"], ["উন", "বা"],
+    ["মতম", "দা"], ["কিলোমিটর"], ["60"], ["লাপ্", "না"], ["সেনাপতি"],
+    ["তান্", "না"], ["চত্প", "দা"], ["খুদোং"], ["চারোইদবশিং"], ["অসি", "গী"],
+    ["খনবীদু", "না"], ["খুন"], ["অসি", "দা"], ["অঙাং"], ["উন্নব", "গী"],
+    ["খুদোংচা", "বা"], ["য়াও", "বা"], ["দিস্পেন্সরি"], ["অমা"], ["শাবিন", "বা"],
+    ["গবর্নমেন্টতা"], ["পাউচে"], ["অসি", "গী"], ["খুত্থাং", "দা"], ["তকশিল্লক", "খি"]
+  ],
+  "pos_tags": [
+    "NOUN", "NOUN", "VERB", "PART", "ADJ", "VERB",
+    "ORG", "ORG", "TITLE", "TITLE", "PER", "PER",
+    "NOUN", "NOUN", "VERB", "NOUN", "NOUN", "NUM",
+    "PART", "LOC", "PART", "VERB", "NOUN", "NOUN",
+    "PART", "VERB", "LOC", "PART", "NOUN", "PART",
+    "NOUN", "VERB", "FAC", "NUM", "VERB",
+    "ORG", "VERB", "PART", "NOUN", "VERB"
+  ],
+  "ner_tags": [
+    "O", "FAC", "O", "O", "O", "O",
+    "ORG", "ORG", "TITLE", "TITLE", "B-PER", "I-PER",
+    "O", "O", "O", "O", "O", "O",
+    "O", "B-LOC", "O", "O", "O", "O",
+    "O", "O", "B-LOC", "O", "O", "O",
+    "O", "O", "B-FAC", "O", "O",
+    "B-ORG", "O", "O", "O", "O"
+  ],
+  "entities": [
+    { "text": "মপি কাউন্সিল", "type": "ORG", "start": 6, "end": 7 },
+    { "text": "ভাইস প্রসিদেন্ট", "type": "TITLE", "start": 8, "end": 9 },
+    { "text": "জয়কুমার শর্ম্ম", "type": "PER", "start": 10, "end": 11 },
+    { "text": "সেনাপতি", "type": "LOC", "start": 19, "end": 19 },
+    { "text": "খুন", "type": "LOC", "start": 26, "end": 26 },
+    { "text": "দিস্পেন্সরি", "type": "FAC", "start": 32, "end": 32 },
+    { "text": "গবর্নমেন্টতা", "type": "ORG", "start": 35, "end": 35 }
+  ],
+  "entity_pairs": [
+    { "head": "জয়কুমার শর্ম্ম", "tail": "মপি কাউন্সিল" },
+    { "head": "জয়কুমার শর্ম্ম", "tail": "ভাইস প্রসিদেন্ট" },
+    { "head": "দিস্পেন্সরি", "tail": "খুন" },
+    { "head": "গবর্নমেন্টতা", "tail": "দিস্পেন্সরি" }
+  ],
+  "relation_type": [
+    "AFFILIATED_WITH",
+    "HOLDS_TITLE",
+    "LOCATED_IN",
+    "REQUESTED_FROM"
+  ],
+  "relations": [
+    { "head": "জয়কুমার শর্ম্ম", "tail": "মপি কাউন্সিল", "relation": "AFFILIATED_WITH" },
+    { "head": "জয়কুমার শর্ম্ম", "tail": "ভাইস প্রসিদেন্ট", "relation": "HOLDS_TITLE" },
+    { "head": "দিস্পেন্সরি", "tail": "খুন", "relation": "LOCATED_IN" },
+    { "head": "খুন", "tail": "গবর্নমেন্টতা", "relation": "REQUESTED_FROM" }
+  ],
+  "morpheme_roles": [
+    { "morpheme": "না", "role": "AGENT" },
+    { "morpheme": "গী", "role": "GENITIVE" },
+    { "morpheme": "দা", "role": "LOCATIVE" },
+    { "morpheme": "খি", "role": "PAST" }
+  ],
+  "metadata": {
+    "annotation_status": "auto + heuristic",
+    "notes": "Sentence discusses lack of health facility and request for a dispensary; includes named person and council title."
+  }
+},
+{
+  "sentence_id": "MERED_009",
+  "sentence_text": "হকশেলগা মরী লৈনবদা অতোপ্পা ৱাফম অমদনা খুন অসিগী ঈশিং অসি ফত্তবনা খুন অসিগী খাঞ্জাশিং পুন্সি নুংশাংদবরা অমদি খুঞ্জাশিং অয়াম্বদা গ্যাষ্টিক প্রোব্লেম লৈরব্রা হায়বগী চিংনবসু খুঞ্জাশিংনা ফোঙদোকখি",
+  "tokens": [
+    "হকশেলগা", "মরী", "লৈনবদা", "অতোপ্পা", "ৱাফম", "অমদনা", "খুন", "অসিগী",
+    "ঈশিং", "অসি", "ফত্তবনা", "খুন", "অসিগী", "খাঞ্জাশিং", "পুন্সি",
+    "নুংশাংদবরা", "অমদি", "খুঞ্জাশিং", "অয়াম্বদা", "গ্যাষ্টিক", "প্রোব্লেম",
+    "লৈরব্রা", "হায়বগী", "চিংনবসু", "খুঞ্জাশিংনা", "ফোঙদোকখি"
+  ],
+  "morphological_segmentation": [
+    ["হকশেল", "গা"], ["মরী"], ["লৈনব", "দা"], ["অতোপ্পা"], ["ৱাফম"], ["অমদ", "না"],
+    ["খুন"], ["অসি", "গী"], ["ঈশিং"], ["অসি"], ["ফত্ত", "বনা"], ["খুন"], ["অসি", "গী"],
+    ["খাঞ্জাশিং"], ["পুন", "সি"], ["নুংশাংদবরা"], ["অমদি"], ["খুঞ্জাশিং"],
+    ["অয়াম্ব", "দা"], ["গ্যাষ্টিক"], ["প্রোব্লেম"], ["লৈরব্রা"], ["হায়ব", "গী"],
+    ["চিংনব", "সু"], ["খুঞ্জাশিং", "না"], ["ফোঙদোক", "খি"]
+  ],
+  "pos_tags": [
+    "CONJ", "NOUN", "VERB", "ADJ", "NOUN", "PART",
+    "LOC", "PART", "NOUN", "DET", "VERB", "LOC", "PART",
+    "NOUN", "NOUN", "ADJ", "CONJ", "NOUN",
+    "PART", "NOUN", "NOUN", "VERB", "PART",
+    "VERB", "NOUN", "VERB"
+  ],
+  "ner_tags": [
+    "O", "O", "O", "O", "O", "O",
+    "LOC", "O", "O", "O", "O", "LOC", "O",
+    "O", "O", "O", "O", "O",
+    "O", "B-DISEASE", "I-DISEASE", "O", "O",
+    "O", "O", "O"
+  ],
+  "entities": [
+    { "text": "খুন", "type": "LOC", "start": 6, "end": 6 },
+    { "text": "গ্যাষ্টিক প্রোব্লেম", "type": "DISEASE", "start": 19, "end": 20 }
+  ],
+  "entity_pairs": [
+    { "head": "গ্যাষ্টিক প্রোব্লেম", "tail": "খুন" }
+  ],
+  "relation_type": [
+    "OCCURS_IN"
+  ],
+  "relations": [
+    { "head": "গ্যাষ্টিক প্রোব্লেম", "tail": "খুন", "relation": "OCCURS_IN" }
+  ],
+  "morpheme_roles": [
+    { "morpheme": "গা", "role": "CONJUNCTIVE" },
+    { "morpheme": "দা", "role": "LOCATIVE" },
+    { "morpheme": "গী", "role": "GENITIVE" },
+    { "morpheme": "না", "role": "AGENT" },
+    { "morpheme": "খি", "role": "PAST" }
+  ],
+  "metadata": {
+    "annotation_status": "auto + heuristic",
+    "notes": "Sentence reports unsafe water and gastric problems among villagers."
+  }
+},
+{
+  "sentence_id": "MERED_010",
+  "sentence_text": "মরম অসিদগী মপি কাউন্সিলগী প্রসিদেন্ট থোইদিংজম মনিহারনা খুন অসিগী ঈশিং অসি টেষ্ট তৌথোকপদা মপি কাউন্সিলনা মরুওইবা থৌদাং লৌরগনি হায়নসু ফোঙদোকখি",
+  "tokens": [
+    "মরম", "অসিদগী", "মপি", "কাউন্সিলগী", "প্রসিদেন্ট", "থোইদিংজম",
+    "মনিহারনা", "খুন", "অসিগী", "ঈশিং", "অসি", "টেষ্ট",
+    "তৌথোকপদা", "মপি", "কাউন্সিলনা", "মরুওইবা", "থৌদাং",
+    "লৌরগনি", "হায়নসু", "ফোঙদোকখি"
+  ],
+  "morphological_segmentation": [
+    ["মরম"], ["অসি", "দগী"], ["মপি"], ["কাউন্সিল", "গী"], ["প্রসিদেন্ট"],
+    ["থোইদিংজম"], ["মনিহার", "না"], ["খুন"], ["অসি", "গী"], ["ঈশিং"],
+    ["অসি"], ["টেষ্ট"], ["তৌথোকপ", "দা"], ["মপি"], ["কাউন্সিল", "না"],
+    ["মরুওই", "বা"], ["থৌদাং"], ["লৌরগ", "নি"], ["হায়ন", "সু"], ["ফোঙদোক", "খি"]
+  ],
+  "pos_tags": [
+    "NOUN", "PART", "ORG", "ORG", "TITLE",
+    "PER", "PER", "LOC", "PART", "NOUN",
+    "DET", "NOUN", "VERB", "ORG", "ORG",
+    "ADJ", "NOUN", "VERB", "PART", "VERB"
+  ],
+  "ner_tags": [
+    "O", "O", "B-ORG", "I-ORG", "TITLE",
+    "B-PER", "I-PER", "B-LOC", "O", "O",
+    "O", "O", "O", "B-ORG", "I-ORG",
+    "O", "O", "O", "O", "O"
+  ],
+  "entities": [
+    { "text": "মপি কাউন্সিল", "type": "ORG", "start": 2, "end": 3 },
+    { "text": "প্রসিদেন্ট", "type": "TITLE", "start": 4, "end": 4 },
+    { "text": "থোইদিংজম মনিহার", "type": "PER", "start": 5, "end": 6 },
+    { "text": "খুন", "type": "LOC", "start": 7, "end": 7 }
+  ],
+  "entity_pairs": [
+    { "head": "থোইদিংজম মনিহার", "tail": "মপি কাউন্সিল" },
+    { "head": "থোইদিংজম মনিহার", "tail": "প্রসিদেন্ট" },
+    { "head": "মপি কাউন্সিল", "tail": "খুন" }
+  ],
+  "relation_type": [
+    "AFFILIATED_WITH",
+    "HOLDS_TITLE",
+    "ACTS_ON_BEHALF_OF"
+  ],
+  "relations": [
+    { "head": "থোইদিংজম মনিহার", "tail": "মপি কাউন্সিল", "relation": "AFFILIATED_WITH" },
+    { "head": "থোইদিংজম মনিহার", "tail": "প্রসিদেন্ট", "relation": "HOLDS_TITLE" },
+    { "head": "মপি কাউন্সিল", "tail": "খুন", "relation": "ACTS_ON_BEHALF_OF" }
+  ],
+  "morpheme_roles": [
+    { "morpheme": "দগী", "role": "SOURCE" },
+    { "morpheme": "গী", "role": "GENITIVE" },
+    { "morpheme": "না", "role": "AGENT" },
+    { "morpheme": "দা", "role": "LOCATIVE" },
+    { "morpheme": "নি", "role": "COPULA" },
+    { "morpheme": "খি", "role": "PAST" }
+  ],
+  "metadata": {
+    "annotation_status": "auto + heuristic",
+    "notes": "Statement by the president of a council regarding testing village water."
+  }
+},
+{
+  "sentence_id": "MERED_010",
+  "sentence_text": "মরম অসিদগী মপি কাউন্সিলগী প্রসিদেন্ট থোইদিংজম মনিহারনা খুন অসিগী ঈশিং অসি টেষ্ট তৌথোকপদা মপি কাউন্সিলনা মরুওইবা থৌদাং লৌরগনি হায়নসু ফোঙদোকখি",
+  "tokens": [
+    "মরম", "অসিদগী", "মপি", "কাউন্সিলগী", "প্রসিদেন্ট", "থোইদিংজম",
+    "মনিহারনা", "খুন", "অসিগী", "ঈশিং", "অসি", "টেষ্ট",
+    "তৌথোকপদা", "মপি", "কাউন্সিলনা", "মরুওইবা", "থৌদাং",
+    "লৌরগনি", "হায়নসু", "ফোঙদোকখি"
+  ],
+  "morphological_segmentation": [
+    ["মরম"], ["অসি", "দগী"], ["মপি"], ["কাউন্সিল", "গী"], ["প্রসিদেন্ট"],
+    ["থোইদিংজম"], ["মনিহার", "না"], ["খুন"], ["অসি", "গী"], ["ঈশিং"],
+    ["অসি"], ["টেষ্ট"], ["তৌথোকপ", "দা"], ["মপি"], ["কাউন্সিল", "না"],
+    ["মরুওই", "বা"], ["থৌদাং"], ["লৌরগ", "নি"], ["হায়ন", "সু"], ["ফোঙদোক", "খি"]
+  ],
+  "pos_tags": [
+    "NOUN", "PART", "ORG", "ORG", "TITLE",
+    "PER", "PER", "LOC", "PART", "NOUN",
+    "DET", "NOUN", "VERB", "ORG", "ORG",
+    "ADJ", "NOUN", "VERB", "PART", "VERB"
+  ],
+  "ner_tags": [
+    "O", "O", "B-ORG", "I-ORG", "TITLE",
+    "B-PER", "I-PER", "B-LOC", "O", "O",
+    "O", "O", "O", "B-ORG", "I-ORG",
+    "O", "O", "O", "O", "O"
+  ],
+  "entities": [
+    { "text": "মপি কাউন্সিল", "type": "ORG", "start": 2, "end": 3 },
+    { "text": "প্রসিদেন্ট", "type": "TITLE", "start": 4, "end": 4 },
+    { "text": "থোইদিংজম মনিহার", "type": "PER", "start": 5, "end": 6 },
+    { "text": "খুন", "type": "LOC", "start": 7, "end": 7 }
+  ],
+  "entity_pairs": [
+    { "head": "থোইদিংজম মনিহার", "tail": "মপি কাউন্সিল" },
+    { "head": "থোইদিংজম মনিহার", "tail": "প্রসিদেন্ট" },
+    { "head": "মপি কাউন্সিল", "tail": "খুন" }
+  ],
+  "relation_type": [
+    "AFFILIATED_WITH",
+    "HOLDS_TITLE",
+    "ACTS_ON_BEHALF_OF"
+  ],
+  "relations": [
+    { "head": "থোইদিংজম মনিহার", "tail": "মপি কাউন্সিল", "relation": "AFFILIATED_WITH" },
+    { "head": "থোইদিংজম মনিহার", "tail": "প্রসিদেন্ট", "relation": "HOLDS_TITLE" },
+    { "head": "মপি কাউন্সিল", "tail": "খুন", "relation": "ACTS_ON_BEHALF_OF" }
+  ],
+  "morpheme_roles": [
+    { "morpheme": "দগী", "role": "SOURCE" },
+    { "morpheme": "গী", "role": "GENITIVE" },
+    { "morpheme": "না", "role": "AGENT" },
+    { "morpheme": "দা", "role": "LOCATIVE" },
+    { "morpheme": "নি", "role": "COPULA" },
+    { "morpheme": "খি", "role": "PAST" }
+  ],
+  "metadata": {
+    "annotation_status": "auto + heuristic",
+    "notes": "Statement by the president of a council regarding testing village water."
+  }
+},
+{
+  "sentence_id": "MERED_011",
+  "sentence_text": "ঈশাগী অশোয়বা মীঙোন্দা তাইশিল্লে ইম্ফাল জুন 5 ইশাগী অশোইবা অশোনবগীদমক মীঙোন্দা তাইশিনবা য়াওল্লোয়গী লিচত্ নত্ত্রবসু পুক্নুংদগী লৈরক্লবা মশাগী মরু ওইবা অশোয় বশিংদগী মচেত্ মচেত্ কিন্থরক্লবা এনএসসিএন(আইএম)দি ঙসিসু মখোয়গী প্রোব্লেম খুদিংমক মৈতৈগী য়ুএনএলএফনা থোকহনবনি হায়না লাউবা লেপত্রি হায়না য়ুএনএলএফনা ফোঙদোরক্লি",
+  "tokens": [
+    "ঈশাগী", "অশোয়বা", "মীঙোন্দা", "তাইশিল্লে", "ইম্ফাল", "জুন", "5",
+    "ইশাগী", "অশোইবা", "অশোনবগীদমক", "মীঙোন্দা", "তাইশিনবা",
+    "য়াওল্লোয়গী", "লিচত্", "নত্ত্রবসু", "পুক্নুংদগী", "লৈরক্লবা",
+    "মশাগী", "মরু", "ওইবা", "অশোয়", "বশিংদগী", "মচেত্", "মচেত্",
+    "কিন্থরক্লবা", "এনএসসিএন(আইএম)দি", "ঙসিসু", "মখোয়গী", "প্রোব্লেম",
+    "খুদিংমক", "মৈতৈগী", "য়ুএনএলএফনা", "থোকহনবনি", "হায়না", "লাউবা",
+    "লেপত্রি", "হায়না", "য়ুএনএলএফনা", "ফোঙদোরক্লি"
+  ],
+  "morphological_segmentation": [
+    ["ঈশা", "গী"], ["অশোয়", "বা"], ["মীঙোন", "দা"], ["তাইশিল্লে"], ["ইম্ফাল"], ["জুন"], ["5"],
+    ["ইশা", "গী"], ["অশোই", "বা"], ["অশোনবগীদমক"], ["মীঙোন", "দা"], ["তাইশিন", "বা"],
+    ["য়াওল্লোয়", "গী"], ["লিচত্"], ["নত্ত্রব", "সু"], ["পুক্নুং", "দগী"], ["লৈরক্ল", "বা"],
+    ["মশা", "গী"], ["মরু"], ["ওই", "বা"], ["অশোয়"], ["বশিং", "দগী"], ["মচেত্"], ["মচেত্"],
+    ["কিন্থরক্ল", "বা"], ["এনএসসিএন(আইএম)", "দি"], ["ঙ", "সিসু"], ["মখোয়", "গী"], ["প্রোব্লেম"],
+    ["খুদিংমক"], ["মৈতৈ", "গী"], ["য়ুএনএলএফ", "না"], ["থোকহনব", "নি"], ["হায়", "না"], ["লাউ", "বা"],
+    ["লেপত্রি"], ["হায়", "না"], ["য়ুএনএলএফ", "না"], ["ফোঙদোরক্লি"]
+  ],
+  "pos_tags": [
+    "NOUN", "ADJ", "NOUN", "VERB", "LOC", "DATE", "DATE",
+    "NOUN", "ADJ", "NOUN", "NOUN", "VERB",
+    "NOUN", "NOUN", "PART", "PART", "VERB",
+    "NOUN", "NOUN", "VERB", "NOUN", "PART", "NOUN", "NOUN",
+    "VERB", "ORG", "PART", "PRON", "NOUN",
+    "ADV", "NOUN", "ORG", "VERB", "PART", "VERB",
+    "NOUN", "PART", "ORG", "VERB"
+  ],
+  "ner_tags": [
+    "O", "O", "O", "O", "B-LOC", "B-DATE", "I-DATE",
+    "O", "O", "O", "O", "O",
+    "O", "O", "O", "O", "O",
+    "O", "O", "O", "O", "O", "O", "O",
+    "O", "B-ORG", "O", "O", "O",
+    "O", "O", "B-ORG", "O", "O", "O",
+    "O", "O", "B-ORG", "O"
+  ],
+  "entities": [
+    { "text": "ইম্ফাল", "type": "LOC", "start": 4, "end": 4 },
+    { "text": "জুন 5", "type": "DATE", "start": 5, "end": 6 },
+    { "text": "এনএসসিএন(আইএম)", "type": "ORG", "start": 25, "end": 25 },
+    { "text": "য়ুএনএলএফ", "type": "ORG", "start": 31, "end": 31 },
+    { "text": "য়ুএনএলএফ", "type": "ORG", "start": 37, "end": 37 }
+  ],
+  "entity_pairs": [
+    { "head": "য়ুএনএলএফ", "tail": "এনএসসিএন(আইএম)" },
+    { "head": "এনএসসিএন(আইএম)", "tail": "ইম্ফাল" }
+  ],
+  "relation_type": [
+    "OPPOSES",
+    "MENTIONED_IN"
+  ],
+  "relations": [
+    { "head": "য়ুএনএলএফ", "tail": "এনএসসিএন(আইএম)", "relation": "OPPOSES" },
+    { "head": "এনএসসিএন(আইএম)", "tail": "ইম্ফাল", "relation": "MENTIONED_IN" }
+  ],
+  "morpheme_roles": [
+    { "morpheme": "গী", "role": "GENITIVE" },
+    { "morpheme": "দা", "role": "LOCATIVE" },
+    { "morpheme": "দগী", "role": "SOURCE" },
+    { "morpheme": "দি", "role": "DETERMINER" },
+    { "morpheme": "না", "role": "AGENT" },
+    { "morpheme": "নি", "role": "COPULA" }
+  ],
+  "metadata": {
+    "annotation_status": "auto + heuristic",
+    "notes": "Political/news sentence mentioning organizations, date, and place; relations kept conservative."
+  }
+},
+{
+  "sentence_id": "MERED_012",
+  "sentence_text": "লূপ অসিগী সেনিয়ার পব্লিসিটি ওফিসার কেএসঐচ য়োইহৈবনা থাদোরকপা চেরোল অমনা এনএসসিএন(আইএম)গী ৱাফমগা মরী লৈনবা খূদম পীরদুনা লমদম অসিগী অপুনবা নীংতম লানহৌ অমা শা গত্নবা হোত্নমিন্নরক্লিবা এনএসসিএন(কে)গী চিয়ারমেন খপলাংনা হন্দক মণিপুরগী পাউমী অমদা পীখিবা ইন্টরভিয়ুদা এনএসসিএন(আইএম)না নাগাগী সোবরেন্টি কম্প্রোমাইজ তৌরে হায়না মরাল শীখিবদু করি মরমদগী হায়রক্লিবনো হায়বদুদি খন্থ দদুনা খপ্লাংনা চেকশিনদ্রবদি মৈতৈ অমসুং অতৈনা মহাকি মিং অসি মশাগী ফুরুপকি মায়োক্তা লান্না শীজিন্নরক্কনি হায়না মৈতৈ য়ুএনএলএফনা মহাকপু লানফাগুম ফাজিন্দুনা থম্লকপা মতম য়াম্না কুইরে হায়দুনা য়ুএনএলএফতা মরাল থৈজিন্নবা হোত্নখিবা চোইরোল অসিনি হায়রি",
+  "tokens": [
+    "লূপ", "অসিগী", "সেনিয়ার", "পব্লিসিটি", "ওফিসার", "কেএসঐচ", "য়োইহৈবনা",
+    "থাদোরকপা", "চেরোল", "অমনা", "এনএসসিএন(আইএম)গী", "ৱাফমগা", "মরী",
+    "লৈনবা", "খূদম", "পীরদুনা", "লমদম", "অসিগী", "অপুনবা", "নীংতম",
+    "লানহৌ", "অমা", "শা", "গত্নবা", "হোত্নমিন্নরক্লিবা", "এনএসসিএন(কে)গী",
+    "চিয়ারমেন", "খপলাংনা", "হন্দক", "মণিপুরগী", "পাউমী", "অমদা",
+    "পীখিবা", "ইন্টরভিয়ুদা", "এনএসসিএন(আইএম)না", "নাগাগী", "সোবরেন্টি",
+    "কম্প্রোমাইজ", "তৌরে", "হায়না", "মরাল", "শীখিবদু", "করি", "মরমদগী",
+    "হায়রক্লিবনো", "হায়বদুদি", "খন্থ", "দদুনা", "খপ্লাংনা", "চেকশিনদ্রবদি",
+    "মৈতৈ", "অমসুং", "অতৈনা", "মহাকি", "মিং", "অসি", "মশাগী", "ফুরুপকি",
+    "মায়োক্তা", "লান্না", "শীজিন্নরক্কনি", "হায়না", "মৈতৈ", "য়ুএনএলএফনা",
+    "মহাকপু", "লানফাগুম", "ফাজিন্দুনা", "থম্লকপা", "মতম", "য়াম্না",
+    "কুইরে", "হায়দুনা", "য়ুএনএলএফতা", "মরাল", "থৈজিন্নবা", "হোত্নখিবা",
+    "চোইরোল", "অসিনি", "হায়রি"
+  ],
+  "morphological_segmentation": [],
+  "pos_tags": [],
+  "ner_tags": [],
+  "entities": [
+    { "text": "কেএসঐচ", "type": "ORG", "start": 5, "end": 5 },
+    { "text": "এনএসসিএন(আইএম)", "type": "ORG", "start": 10, "end": 10 },
+    { "text": "এনএসসিএন(কে)", "type": "ORG", "start": 25, "end": 25 },
+    { "text": "চিয়ারমেন", "type": "TITLE", "start": 26, "end": 26 },
+    { "text": "খপলাং", "type": "PER", "start": 27, "end": 27 },
+    { "text": "মণিপুর", "type": "LOC", "start": 29, "end": 29 },
+    { "text": "মৈতৈ", "type": "ORG", "start": 51, "end": 51 },
+    { "text": "য়ুএনএলএফ", "type": "ORG", "start": 64, "end": 64 },
+    { "text": "য়ুএনএলএফতা", "type": "ORG", "start": 73, "end": 73 }
+  ],
+  "entity_pairs": [
+    { "head": "খপলাং", "tail": "চিয়ারমেন" },
+    { "head": "খপলাং", "tail": "এনএসসিএন(কে)" },
+    { "head": "এনএসসিএন(আইএম)", "tail": "য়ুএনএলএফ" },
+    { "head": "য়ুএনএলএফ", "tail": "খপলাং" }
+  ],
+  "relation_type": [
+    "HOLDS_TITLE",
+    "AFFILIATED_WITH",
+    "OPPOSES",
+    "CRITICIZES"
+  ],
+  "relations": [
+    { "head": "খপলাং", "tail": "চিয়ারমেন", "relation": "HOLDS_TITLE" },
+    { "head": "খপলাং", "tail": "এনএসসিএন(কে)", "relation": "AFFILIATED_WITH" },
+    { "head": "য়ুএনএলএফ", "tail": "এনএসসিএন(আইএম)", "relation": "OPPOSES" },
+    { "head": "য়ুএনএলএফ", "tail": "খপলাং", "relation": "CRITICIZES" }
+  ],
+  "morpheme_roles": [
+    { "morpheme": "গী", "role": "GENITIVE" },
+    { "morpheme": "না", "role": "AGENT" },
+    { "morpheme": "দা", "role": "LOCATIVE" },
+    { "morpheme": "দগী", "role": "SOURCE" },
+    { "morpheme": "নি", "role": "COPULA" },
+    { "morpheme": "খি", "role": "PAST" }
+  ],
+  "metadata": {
+    "annotation_status": "partial heuristic",
+    "notes": "Long political sentence. Entities and core relations annotated; token-level POS/NER should be manually validated."
+  }
+},
+{
+  "sentence_id": "MERED_013",
+  "sentence_text": "অসিগুম্বা চোইরোল অসিনা ডাইলেটিক্স হায়বা ৱাহৈ অসি লৈতেং ওইনা থেত্তুনা য়াম্না ঙাঙজবা অদুবু ডাইলেট্রিকেল ওইনা য়েংবদি ঙমদবা এনএসসিএন(আইএম)গী লুচিংবশিংগী থাক কদায় ফাওবা নেমথখ্রে হায়বদু উত্থোকচৈ হায়রি",
+  "tokens": [
+    "অসিগুম্বা", "চোইরোল", "অসিনা", "ডাইলেটিক্স", "হায়বা", "ৱাহৈ", "অসি",
+    "লৈতেং", "ওইনা", "থেত্তুনা", "য়াম্না", "ঙাঙজবা", "অদুবু",
+    "ডাইলেট্রিকেল", "ওইনা", "য়েংবদি", "ঙমদবা", "এনএসসিএন(আইএম)গী",
+    "লুচিংবশিংগী", "থাক", "কদায়", "ফাওবা", "নেমথখ্রে",
+    "হায়বদু", "উত্থোকচৈ", "হায়রি"
+  ],
+  "morphological_segmentation": [
+    ["অসিগুম", "বা"], ["চোইরোল"], ["অসি", "না"], ["ডাইলেটিক্স"],
+    ["হায়", "বা"], ["ৱাহৈ"], ["অসি"], ["লৈতেং"], ["ওই", "না"],
+    ["থেত্তু", "না"], ["য়াম্না"], ["ঙাঙজ", "বা"], ["অদু", "বু"],
+    ["ডাইলেট্রিকেল"], ["ওই", "না"], ["য়েংব", "দি"], ["ঙমদ", "বা"],
+    ["এনএসসিএন(আইএম)", "গী"], ["লুচিংবশিং", "গী"], ["থাক"], ["কদায়"],
+    ["ফাও", "বা"], ["নেমথ", "খ্রে"], ["হায়বদু"], ["উত্থোকচৈ"], ["হায়রি"]
+  ],
+  "pos_tags": [
+    "ADJ", "NOUN", "PART", "NOUN", "VERB", "NOUN", "DET",
+    "ADV", "VERB", "VERB", "ADV", "VERB", "PART",
+    "ADJ", "VERB", "VERB", "VERB", "ORG", "NOUN", "NOUN",
+    "ADV", "VERB", "VERB", "PART", "VERB", "VERB"
+  ],
+  "ner_tags": [
+    "O", "O", "O", "O", "O", "O", "O",
+    "O", "O", "O", "O", "O", "O",
+    "O", "O", "O", "O", "B-ORG", "O", "O",
+    "O", "O", "O", "O", "O", "O"
+  ],
+  "entities": [
+    { "text": "এনএসসিএন(আইএম)", "type": "ORG", "start": 17, "end": 17 }
+  ],
+  "entity_pairs": [],
+  "relation_type": [],
+  "relations": [],
+  "morpheme_roles": [
+    { "morpheme": "না", "role": "AGENT/CONJ" },
+    { "morpheme": "বু", "role": "OBJECT" },
+    { "morpheme": "গী", "role": "GENITIVE" },
+    { "morpheme": "দি", "role": "DETERMINER" },
+    { "morpheme": "খ্রে", "role": "PERFECTIVE" }
+  ],
+  "metadata": {
+    "annotation_status": "auto + conservative",
+    "notes": "Opinion/commentary sentence mentioning NSCN(IM); no strong explicit inter-entity relation annotated."
+  }
+},
+{
+  "sentence_id": "MERED_013",
+  "sentence_text": "অসিগুম্বা চোইরোল অসিনা ডাইলেটিক্স হায়বা ৱাহৈ অসি লৈতেং ওইনা থেত্তুনা য়াম্না ঙাঙজবা অদুবু ডাইলেট্রিকেল ওইনা য়েংবদি ঙমদবা এনএসসিএন(আইএম)গী লুচিংবশিংগী থাক কদায় ফাওবা নেমথখ্রে হায়বদু উত্থোকচৈ হায়রি",
+  "tokens": [
+    "অসিগুম্বা", "চোইরোল", "অসিনা", "ডাইলেটিক্স", "হায়বা", "ৱাহৈ", "অসি",
+    "লৈতেং", "ওইনা", "থেত্তুনা", "য়াম্না", "ঙাঙজবা", "অদুবু",
+    "ডাইলেট্রিকেল", "ওইনা", "য়েংবদি", "ঙমদবা", "এনএসসিএন(আইএম)গী",
+    "লুচিংবশিংগী", "থাক", "কদায়", "ফাওবা", "নেমথখ্রে",
+    "হায়বদু", "উত্থোকচৈ", "হায়রি"
+  ],
+  "morphological_segmentation": [
+    ["অসিগুম", "বা"], ["চোইরোল"], ["অসি", "না"], ["ডাইলেটিক্স"],
+    ["হায়", "বা"], ["ৱাহৈ"], ["অসি"], ["লৈতেং"], ["ওই", "না"],
+    ["থেত্তু", "না"], ["য়াম্না"], ["ঙাঙজ", "বা"], ["অদু", "বু"],
+    ["ডাইলেট্রিকেল"], ["ওই", "না"], ["য়েংব", "দি"], ["ঙমদ", "বা"],
+    ["এনএসসিএন(আইএম)", "গী"], ["লুচিংবশিং", "গী"], ["থাক"], ["কদায়"],
+    ["ফাও", "বা"], ["নেমথ", "খ্রে"], ["হায়বদু"], ["উত্থোকচৈ"], ["হায়রি"]
+  ],
+  "pos_tags": [
+    "ADJ", "NOUN", "PART", "NOUN", "VERB", "NOUN", "DET",
+    "ADV", "VERB", "VERB", "ADV", "VERB", "PART",
+    "ADJ", "VERB", "VERB", "VERB", "ORG", "NOUN", "NOUN",
+    "ADV", "VERB", "VERB", "PART", "VERB", "VERB"
+  ],
+  "ner_tags": [
+    "O", "O", "O", "O", "O", "O", "O",
+    "O", "O", "O", "O", "O", "O",
+    "O", "O", "O", "O", "B-ORG", "O", "O",
+    "O", "O", "O", "O", "O", "O"
+  ],
+  "entities": [
+    { "text": "এনএসসিএন(আইএম)", "type": "ORG", "start": 17, "end": 17 }
+  ],
+  "entity_pairs": [],
+  "relation_type": [],
+  "relations": [],
+  "morpheme_roles": [
+    { "morpheme": "না", "role": "AGENT/CONJ" },
+    { "morpheme": "বু", "role": "OBJECT" },
+    { "morpheme": "গী", "role": "GENITIVE" },
+    { "morpheme": "দি", "role": "DETERMINER" },
+    { "morpheme": "খ্রে", "role": "PERFECTIVE" }
+  ],
+  "metadata": {
+    "annotation_status": "auto + conservative",
+    "notes": "Opinion/commentary sentence mentioning NSCN(IM); no strong explicit inter-entity relation annotated."
+  }
+},
+{
+  "sentence_id": "MERED_014",
+  "sentence_text": "মতম অমদা লমদম অসিগী নীংতম লানহৌ পুম্নমক্কি মমানি হায়না ইণ্ডিয়াগী মিডিয়া কাঙবুনা ৱাংনা থাঙ্গত্ললম্বা খ্বাইদগী হেন্নসু পাঙ্গল কনবা লানহৌলূপনি হায়না লৌনরম্বা অদুগা খুত্লায় অমসুং পৈশাগী অৱাত্পসু লৈরমদবা এনএসসিএন(আইএম)না ঙসি মচেত্ মচেত্ তানা কায়রক্লিবাসিগী মরুওইবা মরম করিনো হায়না হংলদুনা লমদম অসিগী য়েক্নবনা কনানো অমসুং মচিন মনাওনা কনানো মশক শেংনা খঙদবদগী পোলিসিগী অহান অকোন লেপ্পদা লানবনরা হায়নসু হংলক্লি",
+  "tokens": [
+    "মতম", "অমদা", "লমদম", "অসিগী", "নীংতম", "লানহৌ", "পুম্নমক্কি", "মমানি",
+    "হায়না", "ইণ্ডিয়াগী", "মিডিয়া", "কাঙবুনা", "ৱাংনা", "থাঙ্গত্ললম্বা",
+    "খ্বাইদগী", "হেন্নসু", "পাঙ্গল", "কনবা", "লানহৌলূপনি", "হায়না",
+    "লৌনরম্বা", "অদুগা", "খুত্লায়", "অমসুং", "পৈশাগী", "অৱাত্পসু",
+    "লৈরমদবা", "এনএসসিএন(আইএম)না", "ঙসি", "মচেত্", "মচেত্", "তানা",
+    "কায়রক্লিবাসিগী", "মরুওইবা", "মরম", "করিনো", "হায়না", "হংলদুনা",
+    "লমদম", "অসিগী", "য়েক্নবনা", "কনানো", "অমসুং", "মচিন", "মনাওনা",
+    "কনানো", "মশক", "শেংনা", "খঙদবদগী", "পোলিসিগী", "অহান", "অকোন",
+    "লেপ্পদা", "লানবনরা", "হায়নসু", "হংলক্লি"
+  ],
+  "morphological_segmentation": [],
+  "pos_tags": [],
+  "ner_tags": [
+    "O", "O", "O", "O", "O", "O", "O", "O",
+    "O", "B-LOC", "B-ORG", "O", "O", "O",
+    "O", "O", "O", "O", "O", "O",
+    "O", "O", "O", "O", "O", "O",
+    "O", "B-ORG", "O", "O", "O", "O",
+    "O", "O", "O", "O", "O", "O",
+    "O", "O", "O", "O", "O", "O", "O",
+    "O", "O", "O", "O", "O", "O", "O",
+    "O", "O", "O", "O"
+  ],
+  "entities": [
+    { "text": "ইণ্ডিয়া", "type": "LOC", "start": 9, "end": 9 },
+    { "text": "মিডিয়া", "type": "ORG", "start": 10, "end": 10 },
+    { "text": "এনএসসিএন(আইএম)", "type": "ORG", "start": 27, "end": 27 }
+  ],
+  "entity_pairs": [
+    { "head": "মিডিয়া", "tail": "ইণ্ডিয়া" },
+    { "head": "এনএসসিএন(আইএম)", "tail": "মিডিয়া" }
+  ],
+  "relation_type": [
+    "LOCATED_IN",
+    "MENTIONED_BY"
+  ],
+  "relations": [
+    { "head": "মিডিয়া", "tail": "ইণ্ডিয়া", "relation": "LOCATED_IN" },
+    { "head": "এনএসসিএন(আইএম)", "tail": "মিডিয়া", "relation": "MENTIONED_BY" }
+  ],
+  "morpheme_roles": [
+    { "morpheme": "গী", "role": "GENITIVE" },
+    { "morpheme": "না", "role": "AGENT" },
+    { "morpheme": "সু", "role": "ADDITIVE" },
+    { "morpheme": "দগী", "role": "SOURCE" },
+    { "morpheme": "দা", "role": "LOCATIVE" }
+  ],
+  "metadata": {
+    "annotation_status": "partial heuristic",
+    "notes": "Long political discourse sentence. Core entities retained; token-level tags should be manually validated."
+  }
+},
+{
+  "sentence_id": "MERED_015",
+  "sentence_text": "নাগানি হায়না মশক তাকচরবসু লোনলি তিন্নদবা অমদি চীংগী লমশিংদা থাপ্না থাপ্না খুন্দাবা অপীকপা ফুরুপ ট্রাইব ময়াম অমা পুনশিনবদা চেন্নরিবা কন্ট্রাদিক্সন ময়াম অদু ৱাখৈদুনা ট্রাইবকি থাক্তগী নেসন অমা ওইনা শেমগত্নবা অচুম্বা ৱাখল্লোন অমসুং লমজিং পীবা ঙমদবগীরা নত্এগা অৱাং নোংপোক হায়না খঙন রিবা লমদম অসিদা অমগা অমগা মপান তাংননা খুন্দামিন্নরিবা ফুরুপ ময়াম অসিগী অপুনবা শক্তম অমসুং মসিনা লিক্লমচত্কি খোঙচত্তা লৌরক্কদবা য়াওল হিষ্টোরিকেল প্রোসেসকি মায়োক্তা চত্লুবগীরা নত্ত্রগা অরানবা য়ুম্ফম অমদা ইণ্ডিয়াগা সিজ ফয়ার তৌনদুনা পিছ টোল্কতা পুত্থরুবগীরা নত্ত্রগা মৈতৈ অসামিজ অমদি কুকিশিংদা তায়নরগা মশাগী অশোনবা কুপখত্নবা হোত্নরুবগীরা হায়বনচিংবা ৱাহংশিং অসি মশাদা হংজদুনা ঙসি নাগা নীংতম লানহৌগী ফীবম কদায় ফাওবা শোকচিনখ্রে হায়বসি খন্থবগী মহুত্তা এনএসসিএন(আইএম)গী লুচিংবাশিংদি ওইরোইদবা মংলান অমদা তাউদুনা লৈরি হায়রি",
+  "tokens": [
+    "নাগানি", "হায়না", "মশক", "তাকচরবসু", "লোনলি", "তিন্নদবা", "অমদি",
+    "চীংগী", "লমশিংদা", "থাপ্না", "থাপ্না", "খুন্দাবা", "অপীকপা", "ফুরুপ",
+    "ট্রাইব", "ময়াম", "অমা", "পুনশিনবদা", "চেন্নরিবা", "কন্ট্রাদিক্সন",
+    "ময়াম", "অদু", "ৱাখৈদুনা", "ট্রাইবকি", "থাক্তগী", "নেসন", "অমা",
+    "ওইনা", "শেমগত্নবা", "অচুম্বা", "ৱাখল্লোন", "অমসুং", "লমজিং", "পীবা",
+    "ঙমদবগীরা", "নত্এগা", "অৱাং", "নোংপোক", "হায়না", "খঙন", "রিবা",
+    "লমদম", "অসিদা", "অমগা", "অমগা", "মপান", "তাংননা", "খুন্দামিন্নরিবা",
+    "ফুরুপ", "ময়াম", "অসিগী", "অপুনবা", "শক্তম", "অমসুং", "মসিনা",
+    "লিক্লমচত্কি", "খোঙচত্তা", "লৌরক্কদবা", "য়াওল", "হিষ্টোরিকেল", "প্রোসেসকি",
+    "মায়োক্তা", "চত্লুবগীরা", "নত্ত্রগা", "অরানবা", "য়ুম্ফম", "অমদা",
+    "ইণ্ডিয়াগা", "সিজ", "ফয়ার", "তৌনদুনা", "পিছ", "টোল্কতা", "পুত্থরুবগীরা",
+    "নত্ত্রগা", "মৈতৈ", "অসামিজ", "অমদি", "কুকিশিংদা", "তায়নরগা", "মশাগী",
+    "অশোনবা", "কুপখত্নবা", "হোত্নরুবগীরা", "হায়বনচিংবা", "ৱাহংশিং", "অসি",
+    "মশাদা", "হংজদুনা", "ঙসি", "নাগা", "নীংতম", "লানহৌগী", "ফীবম", "কদায়",
+    "ফাওবা", "শোকচিনখ্রে", "হায়বসি", "খন্থবগী", "মহুত্তা", "এনএসসিএন(আইএম)গী",
+    "লুচিংবাশিংদি", "ওইরোইদবা", "মংলান", "অমদা", "তাউদুনা", "লৈরি", "হায়রি"
+  ],
+  "morphological_segmentation": [],
+  "pos_tags": [],
+  "ner_tags": [],
+  "entities": [
+    { "text": "নাগা", "type": "ORG", "start": 93, "end": 93 },
+    { "text": "ইণ্ডিয়া", "type": "LOC", "start": 68, "end": 68 },
+    { "text": "মৈতৈ", "type": "ORG", "start": 77, "end": 77 },
+    { "text": "অসামিজ", "type": "ORG", "start": 78, "end": 78 },
+    { "text": "কুকিশিং", "type": "ORG", "start": 80, "end": 80 },
+    { "text": "এনএসসিএন(আইএম)", "type": "ORG", "start": 102, "end": 102 }
+  ],
+  "entity_pairs": [
+    { "head": "এনএসসিএন(আইএম)", "tail": "নাগা" },
+    { "head": "নাগা", "tail": "ইণ্ডিয়া" },
+    { "head": "মৈতৈ", "tail": "কুকিশিং" }
+  ],
+  "relation_type": [
+    "AFFILIATED_WITH",
+    "CONFLICT_WITH",
+    "INTER_GROUP_RELATION"
+  ],
+  "relations": [
+    { "head": "এনএসসিএন(আইএম)", "tail": "নাগা", "relation": "AFFILIATED_WITH" },
+    { "head": "নাগা", "tail": "ইণ্ডিয়া", "relation": "CONFLICT_WITH" },
+    { "head": "মৈতৈ", "tail": "কুকিশিং", "relation": "INTER_GROUP_RELATION" }
+  ],
+  "morpheme_roles": [
+    { "morpheme": "গী", "role": "GENITIVE" },
+    { "morpheme": "দা", "role": "LOCATIVE" },
+    { "morpheme": "না", "role": "AGENT" },
+    { "morpheme": "গা", "role": "CONJUNCTIVE" },
+    { "morpheme": "খ্রে", "role": "PERFECTIVE" }
+  ],
+  "metadata": {
+    "annotation_status": "partial heuristic",
+    "notes": "Very long ideological/political sentence. Core organizations and broad inter-group relations preserved; requires careful gold annotation later."
+  }
+},
+{
+  "sentence_id": "MERED_016",
+  "sentence_text": "অদুম ওইনমক নুমিদাং অথেঙবা ফাওবদা ফংবা পাউগী মতূং ইন্নদি বিম বাস্নেট 48 কৌবা শওম্বুংদগী নেপালি অমদি মায়দা শোকখি",
+  "tokens": [
+    "অদুম", "ওইনমক", "নুমিদাং", "অথেঙবা", "ফাওবদা", "ফংবা", "পাউগী",
+    "মতূং", "ইন্নদি", "বিম", "বাস্নেট", "48", "কৌবা", "শওম্বুংদগী",
+    "নেপালি", "অমদি", "মায়দা", "শোকখি"
+  ],
+  "morphological_segmentation": [
+    ["অদুম"], ["ওইনমক"], ["নুমিদাং"], ["অথেঙ", "বা"], ["ফাওব", "দা"],
+    ["ফং", "বা"], ["পাউ", "গী"], ["মতূং"], ["ইন্ন", "দি"], ["বিম"],
+    ["বাস্নেট"], ["48"], ["কৌ", "বা"], ["শওম্বুং", "দগী"], ["নেপালি"],
+    ["অমদি"], ["মায়", "দা"], ["শোক", "খি"]
+  ],
+  "pos_tags": [
+    "ADV", "ADV", "TIME", "ADJ", "PART", "VERB", "NOUN",
+    "NOUN", "PART", "PROPN", "PROPN", "NUM", "VERB", "PART",
+    "NOUN", "CONJ", "PART", "VERB"
+  ],
+  "ner_tags": [
+    "O", "O", "O", "O", "O", "O", "O",
+    "O", "O", "B-PER", "I-PER", "I-PER", "O", "O",
+    "B-NORP", "O", "O", "O"
+  ],
+  "entities": [
+    { "text": "বিম বাস্নেট 48", "type": "PER", "start": 9, "end": 11 },
+    { "text": "নেপালি", "type": "NORP", "start": 14, "end": 14 }
+  ],
+  "entity_pairs": [
+    { "head": "বিম বাস্নেট 48", "tail": "নেপালি" }
+  ],
+  "relation_type": [
+    "IDENTIFIED_AS"
+  ],
+  "relations": [
+    { "head": "বিম বাস্নেট 48", "tail": "নেপালি", "relation": "IDENTIFIED_AS" }
+  ],
+  "morpheme_roles": [
+    { "morpheme": "দা", "role": "LOCATIVE" },
+    { "morpheme": "গী", "role": "GENITIVE" },
+    { "morpheme": "দি", "role": "DETERMINER" },
+    { "morpheme": "দগী", "role": "SOURCE" },
+    { "morpheme": "খি", "role": "PAST" }
+  ],
+  "metadata": {
+    "annotation_status": "auto + heuristic",
+    "notes": "Incident sentence with person mention and ethnic/national identifier."
+  }
+},
+{
+  "sentence_id": "MERED_017",
+  "sentence_text": "বোম পোকখায়রকপা অদুদা পাখত্তুনা চেনবদা থৌনাউজম অর্বিন্দকুমার 10 কৌবা অমা শোকখি",
+  "tokens": [
+    "বোম", "পোকখায়রকপা", "অদুদা", "পাখত্তুনা", "চেনবদা",
+    "থৌনাউজম", "অর্বিন্দকুমার", "10", "কৌবা", "অমা", "শোকখি"
+  ],
+  "morphological_segmentation": [
+    ["বোম"], ["পোকখায়রক", "পা"], ["অদু", "দা"], ["পাখত্তু", "না"],
+    ["চেনব", "দা"], ["থৌনাউজম"], ["অর্বিন্দকুমার"], ["10"], ["কৌ", "বা"],
+    ["অমা"], ["শোক", "খি"]
+  ],
+  "pos_tags": [
+    "NOUN", "VERB", "PART", "VERB",
+    "VERB", "PROPN", "PROPN", "NUM", "VERB",
+    "NUM", "VERB"
+  ],
+  "ner_tags": [
+    "O", "O", "O", "O",
+    "O", "B-PER", "I-PER", "I-PER", "O",
+    "O", "O"
+  ],
+  "entities": [
+    { "text": "থৌনাউজম অর্বিন্দকুমার 10", "type": "PER", "start": 5, "end": 7 }
+  ],
+  "entity_pairs": [],
+  "relation_type": [],
+  "relations": [],
+  "morpheme_roles": [
+    { "morpheme": "পা", "role": "NOMINALIZER" },
+    { "morpheme": "দা", "role": "LOCATIVE" },
+    { "morpheme": "না", "role": "AGENT" },
+    { "morpheme": "বা", "role": "NOMINALIZER" },
+    { "morpheme": "খি", "role": "PAST" }
+  ],
+  "metadata": {
+    "annotation_status": "auto + heuristic",
+    "notes": "Explosion/bomb incident sentence; one person mention identified."
+  }
+},
+{
+  "sentence_id": "MERED_018",
+  "sentence_text": "মহাকিনা কিদুনা চেনবদা মখোঙদা য়োত্পিনা থিনবনি",
+  "tokens": [
+    "মহাকিনা", "কিদুনা", "চেনবদা", "মখোঙদা", "য়োত্পিনা", "থিনবনি"
+  ],
+  "morphological_segmentation": [
+    ["মহাকি", "না"], ["কিদু", "না"], ["চেনব", "দা"],
+    ["মখোঙ", "দা"], ["য়োত্পি", "না"], ["থিনব", "নি"]
+  ],
+  "pos_tags": [
+    "PRON", "VERB", "VERB", "NOUN", "VERB", "VERB"
+  ],
+  "ner_tags": [
+    "O", "O", "O", "O", "O", "O"
+  ],
+  "entities": [],
+  "entity_pairs": [],
+  "relation_type": [],
+  "relations": [],
+  "morpheme_roles": [
+    { "morpheme": "না", "role": "AGENT" },
+    { "morpheme": "দা", "role": "LOCATIVE" },
+    { "morpheme": "নি", "role": "COPULA" }
+  ],
+  "metadata": {
+    "annotation_status": "auto + conservative",
+    "notes": "Short narrative sentence; no explicit named entities or stable semantic relation."
+  }
+},
+{
+  "sentence_id": "MERED_019",
+  "sentence_text": "বোমদু কনানা নত্ত্রগা করম্বা লূপনা করি মরমগী পোকখায়হল্লম্বনো হায়বা খঙদ্রি",
+  "tokens": [
+    "বোমদু", "কনানা", "নত্ত্রগা", "করম্বা", "লূপনা",
+    "করি", "মরমগী", "পোকখায়হল্লম্বনো", "হায়বা", "খঙদ্রি"
+  ],
+  "morphological_segmentation": [
+    ["বোমদু"], ["ক", "না", "না"], ["নত্ত্র", "গা"], ["করম", "বা"], ["লূ", "পনা"],
+    ["ক", "রি"], ["মরম", "গী"], ["পোকখায়হল্লম্বনো"], ["হায়", "বা"], ["খঙদ", "রি"]
+  ],
+  "pos_tags": [
+    "NOUN", "VERB", "CONJ", "ADJ", "NOUN",
+    "PRON", "NOUN", "VERB", "VERB", "VERB"
+  ],
+  "ner_tags": [
+    "O", "O", "O", "O", "O",
+    "O", "O", "O", "O", "O"
+  ],
+  "entities": [],
+  "entity_pairs": [],
+  "relation_type": [],
+  "relations": [],
+  "morpheme_roles": [
+    { "morpheme": "না", "role": "AGENT" },
+    { "morpheme": "গা", "role": "CONJUNCTIVE" },
+    { "morpheme": "গী", "role": "GENITIVE" },
+    { "morpheme": "রি", "role": "TAM" }
+  ],
+  "metadata": {
+    "annotation_status": "auto + conservative",
+    "notes": "Interrogative/explanatory sentence; relation layer left empty."
+  }
+},
+{
+  "sentence_id": "MERED_019",
+  "sentence_text": "বোমদু কনানা নত্ত্রগা করম্বা লূপনা করি মরমগী পোকখায়হল্লম্বনো হায়বা খঙদ্রি",
+  "tokens": [
+    "বোমদু", "কনানা", "নত্ত্রগা", "করম্বা", "লূপনা",
+    "করি", "মরমগী", "পোকখায়হল্লম্বনো", "হায়বা", "খঙদ্রি"
+  ],
+  "morphological_segmentation": [
+    ["বোমদু"], ["ক", "না", "না"], ["নত্ত্র", "গা"], ["করম", "বা"], ["লূ", "পনা"],
+    ["ক", "রি"], ["মরম", "গী"], ["পোকখায়হল্লম্বনো"], ["হায়", "বা"], ["খঙদ", "রি"]
+  ],
+  "pos_tags": [
+    "NOUN", "VERB", "CONJ", "ADJ", "NOUN",
+    "PRON", "NOUN", "VERB", "VERB", "VERB"
+  ],
+  "ner_tags": [
+    "O", "O", "O", "O", "O",
+    "O", "O", "O", "O", "O"
+  ],
+  "entities": [],
+  "entity_pairs": [],
+  "relation_type": [],
+  "relations": [],
+  "morpheme_roles": [
+    { "morpheme": "না", "role": "AGENT" },
+    { "morpheme": "গা", "role": "CONJUNCTIVE" },
+    { "morpheme": "গী", "role": "GENITIVE" },
+    { "morpheme": "রি", "role": "TAM" }
+  ],
+  "metadata": {
+    "annotation_status": "auto + conservative",
+    "notes": "Interrogative/explanatory sentence; relation layer left empty."
+  }
+},
+{
+  "sentence_id": "MERED_020",
+  "sentence_text": "টিডিম লম্বী বন্দ মমাঙগী চহিগী ফেব্রুৱারী 23দা ডিষ্ট্রিক্ট ব্লাইণ্ডনেস কন্ট্রোল সোসাইটি বিষ্ণুপুরনা শীন্দুনা পাঙথোকখিবা ঙৌদোং ওপরেসন্দা মীওই মঙা মমিত্ উখিদবগা মরী লৈননা লৈপাকপোকপগী অহিং নোংয়াইদগী জেএসিনা টিডিম লম্বীদা মতম কক্তনা বন্দ তৌগনি হায়না তৌরম্বা অদু হেলঠ মিনিষ্টরনা জেএসিদা পীবা থাজবা মতূং ইন্না মতম খরা য়ৈথোক্লে হায়রি",
+  "tokens": [
+    "টিডিম", "লম্বী", "বন্দ", "মমাঙগী", "চহিগী", "ফেব্রুৱারী", "23দা",
+    "ডিষ্ট্রিক্ট", "ব্লাইণ্ডনেস", "কন্ট্রোল", "সোসাইটি", "বিষ্ণুপুরনা",
+    "শীন্দুনা", "পাঙথোকখিবা", "ঙৌদোং", "ওপরেসন্দা", "মীওই", "মঙা",
+    "মমিত্", "উখিদবগা", "মরী", "লৈননা", "লৈপাকপোকপগী", "অহিং",
+    "নোংয়াইদগী", "জেএসিনা", "টিডিম", "লম্বীদা", "মতম", "কক্তনা",
+    "বন্দ", "তৌগনি", "হায়না", "তৌরম্বা", "অদু", "হেলঠ", "মিনিষ্টরনা",
+    "জেএসিদা", "পীবা", "থাজবা", "মতূং", "ইন্না", "মতম", "খরা",
+    "য়ৈথোক্লে", "হায়রি"
+  ],
+  "morphological_segmentation": [],
+  "pos_tags": [],
+  "ner_tags": [
+    "B-LOC", "I-LOC", "O", "O", "O", "B-DATE", "I-DATE",
+    "B-ORG", "I-ORG", "I-ORG", "I-ORG", "B-LOC",
+    "O", "O", "O", "O", "O", "O",
+    "O", "O", "O", "O", "O", "O",
+    "O", "O", "B-LOC", "I-LOC", "O", "O",
+    "O", "O", "O", "O", "O", "B-TITLE", "I-TITLE",
+    "O", "O", "O", "O", "O", "O", "O",
+    "O", "O"
+  ],
+  "entities": [
+    { "text": "টিডিম লম্বী", "type": "LOC", "start": 0, "end": 1 },
+    { "text": "ফেব্রুৱারী 23দা", "type": "DATE", "start": 5, "end": 6 },
+    { "text": "ডিষ্ট্রিক্ট ব্লাইণ্ডনেস কন্ট্রোল সোসাইটি", "type": "ORG", "start": 7, "end": 10 },
+    { "text": "বিষ্ণুপুর", "type": "LOC", "start": 11, "end": 11 },
+    { "text": "হেলঠ মিনিষ্টর", "type": "TITLE", "start": 35, "end": 36 }
+  ],
+  "entity_pairs": [
+    { "head": "ডিষ্ট্রিক্ট ব্লাইণ্ডনেস কন্ট্রোল সোসাইটি", "tail": "বিষ্ণুপুর" },
+    { "head": "টিডিম লম্বী", "tail": "বন্দ" }
+  ],
+  "relation_type": [
+    "LOCATED_IN",
+    "EVENT_AT"
+  ],
+  "relations": [
+    { "head": "ডিষ্ট্রিক্ট ব্লাইণ্ডনেস কন্ট্রোল সোসাইটি", "tail": "বিষ্ণুপুর", "relation": "LOCATED_IN" },
+    { "head": "বন্দ", "tail": "টিডিম লম্বী", "relation": "EVENT_AT" }
+  ],
+  "morpheme_roles": [
+    { "morpheme": "গী", "role": "GENITIVE" },
+    { "morpheme": "দা", "role": "LOCATIVE" },
+    { "morpheme": "না", "role": "AGENT" },
+    { "morpheme": "নি", "role": "COPULA" },
+    { "morpheme": "লে", "role": "TAM" }
+  ],
+  "metadata": {
+    "annotation_status": "partial heuristic",
+    "notes": "Public-health/news sentence with date, location, organization, and bandh event."
+  }
+},
+{
+  "sentence_id": "MERED_021",
+  "sentence_text": "নোংমৈ দিমাণ্ড তৌরি লানহৌবা অমদি সেক্যুরিটি ফোর্সকি মরক্তা প্রজাশিং কাংদ্রম ওইহনবদা পেন্দবা ঊত্তুনা খূত্লায় পায়বশিং থেংননবা প্রজাশিংদা নোংমৈ পীরো হায়না তকশিন্দুনা লিলোং এরিয়াগী জেএসিনা লৈপাকপোকপা নুমিত্কি অয়ুক পূং 10দগী নুংথিন পূং মরী ফাওবা লিলোং কৈথেলদা ৱাকত্ মীফম চত্থখ্রে হায়রি",
+  "tokens": [
+    "নোংমৈ", "দিমাণ্ড", "তৌরি", "লানহৌবা", "অমদি", "সেক্যুরিটি", "ফোর্সকি",
+    "মরক্তা", "প্রজাশিং", "কাংদ্রম", "ওইহনবদা", "পেন্দবা", "ঊত্তুনা",
+    "খূত্লায়", "পায়বশিং", "থেংননবা", "প্রজাশিংদা", "নোংমৈ", "পীরো",
+    "হায়না", "তকশিন্দুনা", "লিলোং", "এরিয়াগী", "জেএসিনা", "লৈপাকপোকপা",
+    "নুমিত্কি", "অয়ুক", "পূং", "10দগী", "নুংথিন", "পূং", "মরী", "ফাওবা",
+    "লিলোং", "কৈথেলদা", "ৱাকত্", "মীফম", "চত্থখ্রে", "হায়রি"
+  ],
+  "morphological_segmentation": [],
+  "pos_tags": [],
+  "ner_tags": [
+    "O", "O", "O", "O", "O", "ORG", "ORG",
+    "O", "O", "O", "O", "O", "O",
+    "O", "O", "O", "O", "O", "O",
+    "O", "O", "B-LOC", "O", "O", "O",
+    "O", "TIME", "TIME", "TIME", "TIME", "TIME", "TIME", "O",
+    "B-LOC", "I-LOC", "O", "O", "O", "O"
+  ],
+  "entities": [
+    { "text": "সেক্যুরিটি ফোর্সকি", "type": "ORG", "start": 5, "end": 6 },
+    { "text": "লিলোং", "type": "LOC", "start": 21, "end": 21 },
+    { "text": "10দগী নুংথিন পূং মরী ফাওবা", "type": "TIME", "start": 28, "end": 32 },
+    { "text": "লিলোং কৈথেলদা", "type": "LOC", "start": 33, "end": 34 }
+  ],
+  "entity_pairs": [
+    { "head": "সেক্যুরিটি ফোর্সকি", "tail": "লিলোং কৈথেলদা" }
+  ],
+  "relation_type": [
+    "DEPLOYED_AT"
+  ],
+  "relations": [
+    { "head": "সেক্যুরিটি ফোর্সকি", "tail": "লিলোং কৈথেলদা", "relation": "DEPLOYED_AT" }
+  ],
+  "morpheme_roles": [
+    { "morpheme": "দা", "role": "LOCATIVE" },
+    { "morpheme": "গী", "role": "GENITIVE" },
+    { "morpheme": "দগী", "role": "SOURCE" },
+    { "morpheme": "না", "role": "AGENT" },
+    { "morpheme": "খ্রে", "role": "PERFECTIVE" }
+  ],
+  "metadata": {
+    "annotation_status": "partial heuristic",
+    "notes": "Public protest/strike style sentence with time and marketplace location."
+  }
+},
+{
+  "sentence_id": "MERED_021",
+  "sentence_text": "নোংমৈ দিমাণ্ড তৌরি লানহৌবা অমদি সেক্যুরিটি ফোর্সকি মরক্তা প্রজাশিং কাংদ্রম ওইহনবদা পেন্দবা ঊত্তুনা খূত্লায় পায়বশিং থেংননবা প্রজাশিংদা নোংমৈ পীরো হায়না তকশিন্দুনা লিলোং এরিয়াগী জেএসিনা লৈপাকপোকপা নুমিত্কি অয়ুক পূং 10দগী নুংথিন পূং মরী ফাওবা লিলোং কৈথেলদা ৱাকত্ মীফম চত্থখ্রে হায়রি",
+  "tokens": [
+    "নোংমৈ", "দিমাণ্ড", "তৌরি", "লানহৌবা", "অমদি", "সেক্যুরিটি", "ফোর্সকি",
+    "মরক্তা", "প্রজাশিং", "কাংদ্রম", "ওইহনবদা", "পেন্দবা", "ঊত্তুনা",
+    "খূত্লায়", "পায়বশিং", "থেংননবা", "প্রজাশিংদা", "নোংমৈ", "পীরো",
+    "হায়না", "তকশিন্দুনা", "লিলোং", "এরিয়াগী", "জেএসিনা", "লৈপাকপোকপা",
+    "নুমিত্কি", "অয়ুক", "পূং", "10দগী", "নুংথিন", "পূং", "মরী", "ফাওবা",
+    "লিলোং", "কৈথেলদা", "ৱাকত্", "মীফম", "চত্থখ্রে", "হায়রি"
+  ],
+  "morphological_segmentation": [],
+  "pos_tags": [],
+  "ner_tags": [
+    "O", "O", "O", "O", "O", "ORG", "ORG",
+    "O", "O", "O", "O", "O", "O",
+    "O", "O", "O", "O", "O", "O",
+    "O", "O", "B-LOC", "O", "O", "O",
+    "O", "TIME", "TIME", "TIME", "TIME", "TIME", "TIME", "O",
+    "B-LOC", "I-LOC", "O", "O", "O", "O"
+  ],
+  "entities": [
+    { "text": "সেক্যুরিটি ফোর্সকি", "type": "ORG", "start": 5, "end": 6 },
+    { "text": "লিলোং", "type": "LOC", "start": 21, "end": 21 },
+    { "text": "10দগী নুংথিন পূং মরী ফাওবা", "type": "TIME", "start": 28, "end": 32 },
+    { "text": "লিলোং কৈথেলদা", "type": "LOC", "start": 33, "end": 34 }
+  ],
+  "entity_pairs": [
+    { "head": "সেক্যুরিটি ফোর্সকি", "tail": "লিলোং কৈথেলদা" }
+  ],
+  "relation_type": [
+    "DEPLOYED_AT"
+  ],
+  "relations": [
+    { "head": "সেক্যুরিটি ফোর্সকি", "tail": "লিলোং কৈথেলদা", "relation": "DEPLOYED_AT" }
+  ],
+  "morpheme_roles": [
+    { "morpheme": "দা", "role": "LOCATIVE" },
+    { "morpheme": "গী", "role": "GENITIVE" },
+    { "morpheme": "দগী", "role": "SOURCE" },
+    { "morpheme": "না", "role": "AGENT" },
+    { "morpheme": "খ্রে", "role": "PERFECTIVE" }
+  ],
+  "metadata": {
+    "annotation_status": "partial heuristic",
+    "notes": "Public protest/strike style sentence with time and marketplace location."
+  }
+},
+{
+  "sentence_id": "MERED_022",
+  "sentence_text": "ৱাকত্ মীফম চত্থখ্রে জেলদা ফাজিন্দুনা থম্লিবা মাফিফকি প্রসিডেন্ট থাদোকউ হায়না তকশিনবগা লোয়্ননা মহৈরোয় রঞ্জিত্ অমদি জেকিচান্দ নোংমৈনা কাপ্তুনা শোকহনববু য়ানিংদবা উত্তুনা লৈপাকপোকপা নুমিত্তা সিসি হায়র সেকেণ্ডরি স্কুল অমদি টিজি হায়র সেকেণ্ডরি স্কুলগী মহৈরোয়শিংনা ৱাকত্ মীফমগী খোঙজং চঙশিনখ্রে",
+  "tokens": [
+    "ৱাকত্", "মীফম", "চত্থখ্রে", "জেলদা", "ফাজিন্দুনা", "থম্লিবা", "মাফিফকি",
+    "প্রসিডেন্ট", "থাদোকউ", "হায়না", "তকশিনবগা", "লোয়ননা", "মহৈরোয়",
+    "রঞ্জিত্", "অমদি", "জেকিচান্দ", "নোংমৈনা", "কাপ্তুনা", "শোকহনববু",
+    "য়ানিংদবা", "উত্তুনা", "লৈপাকপোকপা", "নুমিত্তা", "সিসি", "হায়র",
+    "সেকেণ্ডরি", "স্কুল", "অমদি", "টিজি", "হায়র", "সেকেণ্ডরি", "স্কুলগী",
+    "মহৈরোয়শিংনা", "ৱাকত্", "মীফমগী", "খোঙজং", "চঙশিনখ্রে"
+  ],
+  "morphological_segmentation": [],
+  "pos_tags": [],
+  "ner_tags": [
+    "O", "O", "O", "O", "O", "O", "O",
+    "TITLE", "O", "O", "O", "O", "O",
+    "B-PER", "O", "B-PER", "O", "O", "O",
+    "O", "O", "O", "O", "O", "O",
+    "O", "B-ORG", "O", "O", "O", "O", "B-ORG",
+    "O", "O", "O", "O", "O"
+  ],
+  "entities": [
+    { "text": "প্রসিডেন্ট", "type": "TITLE", "start": 7, "end": 7 },
+    { "text": "রঞ্জিত্", "type": "PER", "start": 13, "end": 13 },
+    { "text": "জেকিচান্দ", "type": "PER", "start": 15, "end": 15 },
+    { "text": "সিসি হায়র সেকেণ্ডরি স্কুল", "type": "ORG", "start": 23, "end": 26 },
+    { "text": "টিজি হায়র সেকেণ্ডরি স্কুল", "type": "ORG", "start": 28, "end": 31 }
+  ],
+  "entity_pairs": [
+    { "head": "রঞ্জিত্", "tail": "সিসি হায়র সেকেণ্ডরি স্কুল" },
+    { "head": "জেকিচান্দ", "tail": "টিজি হায়র সেকেণ্ডরি স্কুল" }
+  ],
+  "relation_type": [
+    "AFFILIATED_WITH",
+    "AFFILIATED_WITH"
+  ],
+  "relations": [
+    { "head": "রঞ্জিত্", "tail": "সিসি হায়র সেকেণ্ডরি স্কুল", "relation": "AFFILIATED_WITH" },
+    { "head": "জেকিচান্দ", "tail": "টিজি হায়র সেকেণ্ডরি স্কুল", "relation": "AFFILIATED_WITH" }
+  ],
+  "morpheme_roles": [
+    { "morpheme": "দা", "role": "LOCATIVE" },
+    { "morpheme": "না", "role": "AGENT" },
+    { "morpheme": "বু", "role": "OBJECT" },
+    { "morpheme": "গী", "role": "GENITIVE" },
+    { "morpheme": "খ্রে", "role": "PERFECTIVE" }
+  ],
+  "metadata": {
+    "annotation_status": "partial heuristic",
+    "notes": "Collective action/protest sentence with two person mentions and two school organizations."
+  }
+},
+{
+  "sentence_id": "MERED_023",
+  "sentence_text": "ইডিটরেল গাইখাঙমগী তেঞ্জৈ পোলিটিকেল পার্টি অমগী প্রসিডেন্টনা মহাকি পার্টিনা লুচিংবা গবর্নমেন্ট অমগী অহো-অরাকি মরমদা ঙাঙবা হায়বসি পঙনা থোক্তবা অমনি",
+  "tokens": [
+    "ইডিটরেল", "গাইখাঙমগী", "তেঞ্জৈ", "পোলিটিকেল", "পার্টি", "অমগী",
+    "প্রসিডেন্টনা", "মহাকি", "পার্টিনা", "লুচিংবা", "গবর্নমেন্ট", "অমগী",
+    "অহো-অরাকি", "মরমদা", "ঙাঙবা", "হায়বসি", "পঙনা", "থোক্তবা", "অমনি"
+  ],
+  "morphological_segmentation": [],
+  "pos_tags": [],
+  "ner_tags": [
+    "O", "B-PER", "O", "O", "B-ORG", "O",
+    "TITLE", "O", "B-ORG", "O", "B-ORG", "O",
+    "O", "O", "O", "O", "O", "O", "O"
+  ],
+  "entities": [
+    { "text": "গাইখাঙম", "type": "PER", "start": 1, "end": 1 },
+    { "text": "পার্টি", "type": "ORG", "start": 4, "end": 4 },
+    { "text": "প্রসিডেন্ট", "type": "TITLE", "start": 6, "end": 6 },
+    { "text": "গবর্নমেন্ট", "type": "ORG", "start": 10, "end": 10 }
+  ],
+  "entity_pairs": [
+    { "head": "গাইখাঙম", "tail": "প্রসিডেন্ট" },
+    { "head": "গাইখাঙম", "tail": "পার্টি" },
+    { "head": "পার্টি", "tail": "গবর্নমেন্ট" }
+  ],
+  "relation_type": [
+    "HOLDS_TITLE",
+    "AFFILIATED_WITH",
+    "LEADS"
+  ],
+  "relations": [
+    { "head": "গাইখাঙম", "tail": "প্রসিডেন্ট", "relation": "HOLDS_TITLE" },
+    { "head": "গাইখাঙম", "tail": "পার্টি", "relation": "AFFILIATED_WITH" },
+    { "head": "পার্টি", "tail": "গবর্নমেন্ট", "relation": "LEADS" }
+  ],
+  "morpheme_roles": [
+    { "morpheme": "গী", "role": "GENITIVE" },
+    { "morpheme": "না", "role": "AGENT" },
+    { "morpheme": "দা", "role": "LOCATIVE" },
+    { "morpheme": "সি", "role": "DETERMINER" },
+    { "morpheme": "নি", "role": "COPULA" }
+  ],
+  "metadata": {
+    "annotation_status": "auto + heuristic",
+    "notes": "Political/editorial sentence with person-title-party-government linkage."
+  }
+},
+{
+  "sentence_id": "MERED_024",
+  "sentence_text": "মণিপুর প্রদেশ কংগ্রেস কম্মিটিগী প্রসিডেন্ট অমসুং কংগ্রেসকি এমএলএ অমসু ওইরিবা মিষ্টর গাইখাঙমনা মিনিষ্টরশিং অমদি কংগ্রেস এমএলএ অয়াম্বনা মীয়ামগী চাওখত্ থৌরাংগী তোঙান তোঙানবা স্কিমশিং অমদি ডিবলপমেন্ট প্রোজেক্টকি মতাংদা কেন্দ্রগী মীয়ামদা খঙহনবা ৱাত্লি হায়না পেন্দবা ফোঙদোকখিবনি",
+  "tokens": [
+    "মণিপুর", "প্রদেশ", "কংগ্রেস", "কম্মিটিগী", "প্রসিডেন্ট", "অমসুং", "কংগ্রেসকি",
+    "এমএলএ", "অমসু", "ওইরিবা", "মিষ্টর", "গাইখাঙমনা", "মিনিষ্টরশিং",
+    "অমদি", "কংগ্রেস", "এমএলএ", "অয়াম্বনা", "মীয়ামগী", "চাওখত্", "থৌরাংগী",
+    "তোঙান", "তোঙানবা", "স্কিমশিং", "অমদি", "ডিবলপমেন্ট", "প্রোজেক্টকি",
+    "মতাংদা", "কেন্দ্রগী", "মীয়ামদা", "খঙহনবা", "ৱাত্লি", "হায়না", "পেন্দবা",
+    "ফোঙদোকখিবনি"
+  ],
+  "morphological_segmentation": [],
+  "pos_tags": [],
+  "ner_tags": [
+    "B-ORG", "I-ORG", "I-ORG", "I-ORG", "TITLE", "O", "B-ORG",
+    "TITLE", "O", "O", "TITLE", "B-PER", "O",
+    "O", "B-ORG", "TITLE", "O", "O", "O", "O",
+    "O", "O", "O", "O", "O", "O",
+    "O", "B-ORG", "O", "O", "O", "O", "O",
+    "O"
+  ],
+  "entities": [
+    { "text": "মণিপুর প্রদেশ কংগ্রেস কম্মিটি", "type": "ORG", "start": 0, "end": 3 },
+    { "text": "প্রসিডেন্ট", "type": "TITLE", "start": 4, "end": 4 },
+    { "text": "কংগ্রেস", "type": "ORG", "start": 6, "end": 6 },
+    { "text": "এমএলএ", "type": "TITLE", "start": 7, "end": 7 },
+    { "text": "মিষ্টর গাইখাঙম", "type": "PER", "start": 10, "end": 11 },
+    { "text": "কেন্দ্র", "type": "ORG", "start": 27, "end": 27 }
+  ],
+  "entity_pairs": [
+    { "head": "মিষ্টর গাইখাঙম", "tail": "প্রসিডেন্ট" },
+    { "head": "মিষ্টর গাইখাঙম", "tail": "মণিপুর প্রদেশ কংগ্রেস কম্মিটি" },
+    { "head": "কেন্দ্র", "tail": "মীয়াম" }
+  ],
+  "relation_type": [
+    "HOLDS_TITLE",
+    "AFFILIATED_WITH",
+    "COMMUNICATES_TO"
+  ],
+  "relations": [
+    { "head": "মিষ্টর গাইখাঙম", "tail": "প্রসিডেন্ট", "relation": "HOLDS_TITLE" },
+    { "head": "মিষ্টর গাইখাঙম", "tail": "মণিপুর প্রদেশ কংগ্রেস কম্মিটি", "relation": "AFFILIATED_WITH" },
+    { "head": "কেন্দ্র", "tail": "মীয়াম", "relation": "COMMUNICATES_TO" }
+  ],
+  "morpheme_roles": [
+    { "morpheme": "গী", "role": "GENITIVE" },
+    { "morpheme": "না", "role": "AGENT" },
+    { "morpheme": "দা", "role": "LOCATIVE" },
+    { "morpheme": "নি", "role": "COPULA" },
+    { "morpheme": "খি", "role": "PAST" }
+  ],
+  "metadata": {
+    "annotation_status": "partial heuristic",
+    "notes": "Political statement sentence with party, title, and person."
+  }
+},
+{
+  "sentence_id": "MERED_025",
+  "sentence_text": "এলেক্সনগী রেল্লি অমদা ঙাঙবা নত্ত্রগা অতোপ্পা থৌরমদা ঙাঙবা নত্তে ব্লোক লেভেলগী কংগ্রেস ৱার্করশিংগী কনফরেন্স অমদা ফোঙদোকখিবনি",
+  "tokens": [
+    "এলেক্সনগী", "রেল্লি", "অমদা", "ঙাঙবা", "নত্ত্রগা", "অতোপ্পা",
+    "থৌরমদা", "ঙাঙবা", "নত্তে", "ব্লোক", "লেভেলগী", "কংগ্রেস",
+    "ৱার্করশিংগী", "কনফরেন্স", "অমদা", "ফোঙদোকখিবনি"
+  ],
+  "morphological_segmentation": [
+    ["এলেক্সন", "গী"], ["রেল্লি"], ["অম", "দা"], ["ঙাঙ", "বা"], ["নত্ত্র", "গা"], ["অতোপ্পা"],
+    ["থৌরম", "দা"], ["ঙাঙ", "বা"], ["নত্তে"], ["ব্লোক"], ["লেভেল", "গী"], ["কংগ্রেস"],
+    ["ৱার্করশিং", "গী"], ["কনফরেন্স"], ["অম", "দা"], ["ফোঙদোক", "খি", "বনি"]
+  ],
+  "pos_tags": [
+    "NOUN", "NOUN", "PART", "VERB", "CONJ", "ADJ",
+    "NOUN", "VERB", "ADV", "NOUN", "NOUN", "ORG",
+    "NOUN", "NOUN", "PART", "VERB"
+  ],
+  "ner_tags": [
+    "O", "O", "O", "O", "O", "O",
+    "O", "O", "O", "O", "O", "B-ORG",
+    "O", "O", "O", "O"
+  ],
+  "entities": [
+    { "text": "কংগ্রেস", "type": "ORG", "start": 11, "end": 11 },
+    { "text": "কনফরেন্স", "type": "EVENT", "start": 13, "end": 13 }
+  ],
+  "entity_pairs": [
+    { "head": "কনফরেন্স", "tail": "কংগ্রেস" }
+  ],
+  "relation_type": [
+    "ORGANIZED_BY"
+  ],
+  "relations": [
+    { "head": "কনফরেন্স", "tail": "কংগ্রেস", "relation": "ORGANIZED_BY" }
+  ],
+  "morpheme_roles": [
+    { "morpheme": "গী", "role": "GENITIVE" },
+    { "morpheme": "দা", "role": "LOCATIVE" },
+    { "morpheme": "গা", "role": "CONJUNCTIVE" },
+    { "morpheme": "খি", "role": "PAST" }
+  ],
+  "metadata": {
+    "annotation_status": "auto + heuristic",
+    "notes": "Conference-related political event sentence."
+  }
+},
+
